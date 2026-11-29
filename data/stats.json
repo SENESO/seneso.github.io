@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-11-28T20:03:24Z",
+ "generatedAt": "2026-11-29T07:28:21Z",
  "owner": "SENESO",
  "totals": {
-  "repositories": 74,
-  "public": 67,
+  "repositories": 75,
+  "public": 68,
   "private": 7,
-  "codeLines": 3435882,
-  "commits": 2602,
+  "codeLines": 3439699,
+  "commits": 2717,
   "languages": 22,
   "mergedPRs": 5
  },
  "languages": [
   {
    "name": "C#",
-   "lines": 2510137,
+   "lines": 2512738,
    "pct": 73.1
   },
   {
@@ -23,8 +23,8 @@
   },
   {
    "name": "TypeScript",
-   "lines": 151964,
-   "pct": 4.4
+   "lines": 153215,
+   "pct": 4.5
   },
   {
    "name": "C++",
@@ -34,7 +34,7 @@
   {
    "name": "PHP",
    "lines": 70482,
-   "pct": 2.1
+   "pct": 2.0
   },
   {
    "name": "C/C++ Header",
@@ -53,7 +53,7 @@
   },
   {
    "name": "JavaScript",
-   "lines": 42721,
+   "lines": 42662,
    "pct": 1.2
   },
   {
@@ -63,12 +63,12 @@
   },
   {
    "name": "CSS",
-   "lines": 15216,
+   "lines": 15220,
    "pct": 0.4
   },
   {
    "name": "HTML",
-   "lines": 13644,
+   "lines": 13664,
    "pct": 0.4
   },
   {
@@ -154,7 +154,7 @@
    },
    {
     "month": "2026-11",
-    "commits": 842
+    "commits": 957
    }
   ],
   "dailyCommits": [
@@ -404,14 +404,18 @@
    },
    {
     "date": "2026-11-28",
-    "commits": 220
+    "commits": 243
+   },
+   {
+    "date": "2026-11-29",
+    "commits": 92
    }
   ],
-  "totalCommits": 2602,
+  "totalCommits": 2717,
   "firstMonth": "2025-03",
   "lastMonth": "2026-11",
   "firstDay": "2025-03-17",
-  "lastDay": "2026-11-28"
+  "lastDay": "2026-11-29"
  },
  "projects": [
   {
@@ -674,6 +678,29 @@
    "forks": 0,
    "createdAt": "2026-11-24T22:36:30Z",
    "updatedAt": "2026-11-24T22:36:31Z",
+   "group": "library"
+  },
+  {
+   "name": "developer-signal",
+   "url": "https://github.com/SENESO/developer-signal",
+   "visibility": "Public",
+   "summary": "",
+   "primaryLanguage": "C#",
+   "topLanguages": [
+    {
+     "name": "C#",
+     "lines": 2285
+    }
+   ],
+   "codeLines": 2285,
+   "treeLines": 2532,
+   "locSource": "github-clone",
+   "license": null,
+   "tests": null,
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-11-29T05:54:55Z",
+   "updatedAt": "2026-11-29T06:09:27Z",
    "group": "library"
   },
   {
@@ -1600,19 +1627,19 @@
    "topLanguages": [
     {
      "name": "C#",
-     "lines": 89553
+     "lines": 89869
     },
     {
      "name": "TypeScript",
-     "lines": 66669
+     "lines": 67920
     },
     {
      "name": "JavaScript",
-     "lines": 20674
+     "lines": 20615
     }
    ],
-   "codeLines": 180375,
-   "treeLines": 502698,
+   "codeLines": 181907,
+   "treeLines": 508868,
    "locSource": "github-clone",
    "license": "See LICENSE",
    "tests": null,
