@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-11-29T20:31:41Z",
+ "generatedAt": "2026-11-30T08:23:09Z",
  "owner": "SENESO",
  "totals": {
   "repositories": 75,
   "public": 68,
   "private": 7,
-  "codeLines": 3441851,
-  "commits": 2824,
+  "codeLines": 3442575,
+  "commits": 2849,
   "languages": 22,
   "mergedPRs": 5
  },
  "languages": [
   {
    "name": "C#",
-   "lines": 2513988,
+   "lines": 2514165,
    "pct": 73.0
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "name": "TypeScript",
-   "lines": 153974,
+   "lines": 154448,
    "pct": 4.5
   },
   {
@@ -53,7 +53,7 @@
   },
   {
    "name": "JavaScript",
-   "lines": 42773,
+   "lines": 42826,
    "pct": 1.2
   },
   {
@@ -63,7 +63,7 @@
   },
   {
    "name": "CSS",
-   "lines": 15240,
+   "lines": 15260,
    "pct": 0.4
   },
   {
@@ -154,7 +154,7 @@
    },
    {
     "month": "2026-11",
-    "commits": 1064
+    "commits": 1089
    }
   ],
   "dailyCommits": [
@@ -408,14 +408,18 @@
    },
    {
     "date": "2026-11-29",
-    "commits": 199
+    "commits": 205
+   },
+   {
+    "date": "2026-11-30",
+    "commits": 19
    }
   ],
-  "totalCommits": 2824,
+  "totalCommits": 2849,
   "firstMonth": "2025-03",
   "lastMonth": "2026-11",
   "firstDay": "2025-03-17",
-  "lastDay": "2026-11-29"
+  "lastDay": "2026-11-30"
  },
  "projects": [
   {
@@ -1627,19 +1631,19 @@
    "topLanguages": [
     {
      "name": "C#",
-     "lines": 91119
+     "lines": 91296
     },
     {
      "name": "TypeScript",
-     "lines": 68679
+     "lines": 69153
     },
     {
      "name": "JavaScript",
-     "lines": 20726
+     "lines": 20779
     }
    ],
-   "codeLines": 184059,
-   "treeLines": 511342,
+   "codeLines": 184783,
+   "treeLines": 512118,
    "locSource": "github-clone",
    "license": "See LICENSE",
    "tests": null,
