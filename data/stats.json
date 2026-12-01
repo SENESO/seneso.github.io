@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-11-30T08:23:09Z",
+ "generatedAt": "2026-12-01T02:04:09Z",
  "owner": "SENESO",
  "totals": {
-  "repositories": 75,
-  "public": 68,
+  "repositories": 76,
+  "public": 69,
   "private": 7,
-  "codeLines": 3442575,
-  "commits": 2849,
+  "codeLines": 3443291,
+  "commits": 2909,
   "languages": 22,
   "mergedPRs": 5
  },
  "languages": [
   {
    "name": "C#",
-   "lines": 2514165,
+   "lines": 2514431,
    "pct": 73.0
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "name": "TypeScript",
-   "lines": 154448,
+   "lines": 154858,
    "pct": 4.5
   },
   {
@@ -53,7 +53,7 @@
   },
   {
    "name": "JavaScript",
-   "lines": 42826,
+   "lines": 42857,
    "pct": 1.2
   },
   {
@@ -63,7 +63,7 @@
   },
   {
    "name": "CSS",
-   "lines": 15260,
+   "lines": 15269,
    "pct": 0.4
   },
   {
@@ -154,7 +154,11 @@
    },
    {
     "month": "2026-11",
-    "commits": 1089
+    "commits": 1139
+   },
+   {
+    "month": "2026-12",
+    "commits": 10
    }
   ],
   "dailyCommits": [
@@ -412,16 +416,43 @@
    },
    {
     "date": "2026-11-30",
-    "commits": 19
+    "commits": 69
+   },
+   {
+    "date": "2026-12-01",
+    "commits": 10
    }
   ],
-  "totalCommits": 2849,
+  "totalCommits": 2909,
   "firstMonth": "2025-03",
-  "lastMonth": "2026-11",
+  "lastMonth": "2026-12",
   "firstDay": "2025-03-17",
-  "lastDay": "2026-11-30"
+  "lastDay": "2026-12-01"
  },
  "projects": [
+  {
+   "name": "advent-of-code-2026",
+   "url": "https://github.com/SENESO/advent-of-code-2026",
+   "visibility": "Public",
+   "summary": "Advent of Code 2026 solutions in C# (.NET)",
+   "primaryLanguage": "C#",
+   "topLanguages": [
+    {
+     "name": "C#",
+     "lines": 40
+    }
+   ],
+   "codeLines": 40,
+   "treeLines": 180,
+   "locSource": "github-clone",
+   "license": "MIT",
+   "tests": null,
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-11-30T10:31:49Z",
+   "updatedAt": "2026-11-30T10:32:02Z",
+   "group": "library"
+  },
   {
    "name": "agaza",
    "url": "https://github.com/SENESO/agaza",
@@ -1631,19 +1662,19 @@
    "topLanguages": [
     {
      "name": "C#",
-     "lines": 91296
+     "lines": 91522
     },
     {
      "name": "TypeScript",
-     "lines": 69153
+     "lines": 69563
     },
     {
      "name": "JavaScript",
-     "lines": 20779
+     "lines": 20810
     }
    ],
-   "codeLines": 184783,
-   "treeLines": 512118,
+   "codeLines": 185459,
+   "treeLines": 512953,
    "locSource": "github-clone",
    "license": "See LICENSE",
    "tests": null,
@@ -2038,7 +2069,7 @@
     }
    ],
    "codeLines": 1553,
-   "treeLines": 3977,
+   "treeLines": 3981,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
