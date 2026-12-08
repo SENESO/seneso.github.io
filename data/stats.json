@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-07T08:11:39Z",
+ "generatedAt": "2026-12-08T02:01:04Z",
  "owner": "SENESO",
  "totals": {
-  "repositories": 77,
-  "public": 70,
+  "repositories": 78,
+  "public": 71,
   "private": 7,
-  "codeLines": 3461889,
-  "commits": 3161,
+  "codeLines": 3464767,
+  "commits": 3162,
   "languages": 22,
   "mergedPRs": 5
  },
  "languages": [
   {
    "name": "C#",
-   "lines": 2514284,
+   "lines": 2514927,
    "pct": 72.6
   },
   {
@@ -48,12 +48,12 @@
   },
   {
    "name": "Razor",
-   "lines": 44909,
+   "lines": 45153,
    "pct": 1.3
   },
   {
    "name": "JavaScript",
-   "lines": 43623,
+   "lines": 44056,
    "pct": 1.3
   },
   {
@@ -63,7 +63,7 @@
   },
   {
    "name": "CSS",
-   "lines": 16389,
+   "lines": 17947,
    "pct": 0.5
   },
   {
@@ -158,7 +158,7 @@
    },
    {
     "month": "2026-12",
-    "commits": 268
+    "commits": 269
    }
   ],
   "dailyCommits": [
@@ -444,10 +444,10 @@
    },
    {
     "date": "2026-12-07",
-    "commits": 2
+    "commits": 3
    }
   ],
-  "totalCommits": 3161,
+  "totalCommits": 3162,
   "firstMonth": "2025-03",
   "lastMonth": "2026-12",
   "firstDay": "2025-03-17",
@@ -1206,6 +1206,37 @@
    "forks": 0,
    "createdAt": "2026-11-28T03:47:40Z",
    "updatedAt": "2026-12-06T05:32:24Z",
+   "group": "course"
+  },
+  {
+   "name": "G-NET-91-MVC02",
+   "url": "https://github.com/SENESO/G-NET-91-MVC02",
+   "visibility": "Public",
+   "summary": "MVC Session 02 demo",
+   "primaryLanguage": "CSS",
+   "topLanguages": [
+    {
+     "name": "CSS",
+     "lines": 1558
+    },
+    {
+     "name": "C#",
+     "lines": 643
+    },
+    {
+     "name": "JavaScript",
+     "lines": 433
+    }
+   ],
+   "codeLines": 2878,
+   "treeLines": 64131,
+   "locSource": "github-clone",
+   "license": null,
+   "tests": null,
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-07T09:56:23Z",
+   "updatedAt": "2026-12-07T09:58:50Z",
    "group": "course"
   },
   {
@@ -2124,7 +2155,7 @@
     }
    ],
    "codeLines": 1553,
-   "treeLines": 4060,
+   "treeLines": 4064,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
