@@ -1,119 +1,119 @@
 {
- "generatedAt": "2026-12-10T22:44:33Z",
+ "generatedAt": "2026-12-11T15:09:29Z",
  "owner": "SENESO",
  "totals": {
-  "repositories": 78,
-  "public": 71,
+  "repositories": 79,
+  "public": 72,
   "private": 7,
-  "codeLines": 3466091,
-  "commits": 3165,
+  "codeLines": 13419482,
+  "commits": 3169,
   "languages": 22,
   "mergedPRs": 5
  },
  "languages": [
   {
    "name": "C#",
-   "lines": 2516251,
-   "pct": 72.6
+   "lines": 10173055,
+   "pct": 75.8
+  },
+  {
+   "name": "C++",
+   "lines": 1373459,
+   "pct": 10.2
+  },
+  {
+   "name": "C/C++ Header",
+   "lines": 564361,
+   "pct": 4.2
+  },
+  {
+   "name": "C",
+   "lines": 469375,
+   "pct": 3.5
   },
   {
    "name": "Rust",
    "lines": 242811,
-   "pct": 7.0
+   "pct": 1.8
   },
   {
    "name": "TypeScript",
-   "lines": 155089,
-   "pct": 4.5
-  },
-  {
-   "name": "C++",
-   "lines": 141129,
-   "pct": 4.1
+   "lines": 189758,
+   "pct": 1.4
   },
   {
    "name": "PHP",
    "lines": 87089,
-   "pct": 2.5
-  },
-  {
-   "name": "C/C++ Header",
-   "lines": 69972,
-   "pct": 2.0
+   "pct": 0.6
   },
   {
    "name": "Python",
-   "lines": 60764,
-   "pct": 1.8
-  },
-  {
-   "name": "Razor",
-   "lines": 45153,
-   "pct": 1.3
+   "lines": 80376,
+   "pct": 0.6
   },
   {
    "name": "JavaScript",
-   "lines": 44056,
-   "pct": 1.3
-  },
-  {
-   "name": "PowerShell",
-   "lines": 25012,
-   "pct": 0.7
-  },
-  {
-   "name": "CSS",
-   "lines": 17947,
-   "pct": 0.5
-  },
-  {
-   "name": "HTML",
-   "lines": 13685,
+   "lines": 49132,
    "pct": 0.4
   },
   {
-   "name": "Java",
-   "lines": 10690,
+   "name": "Razor",
+   "lines": 45545,
    "pct": 0.3
+  },
+  {
+   "name": "PowerShell",
+   "lines": 31692,
+   "pct": 0.2
+  },
+  {
+   "name": "Shell",
+   "lines": 28709,
+   "pct": 0.2
+  },
+  {
+   "name": "CSS",
+   "lines": 17950,
+   "pct": 0.1
+  },
+  {
+   "name": "HTML",
+   "lines": 14936,
+   "pct": 0.1
+  },
+  {
+   "name": "Swift",
+   "lines": 11496,
+   "pct": 0.1
+  },
+  {
+   "name": "Java",
+   "lines": 11122,
+   "pct": 0.1
   },
   {
    "name": "T-SQL",
    "lines": 9643,
-   "pct": 0.3
-  },
-  {
-   "name": "Shell",
-   "lines": 8060,
-   "pct": 0.2
+   "pct": 0.1
   },
   {
    "name": "SCSS",
    "lines": 7915,
-   "pct": 0.2
+   "pct": 0.1
   },
   {
    "name": "Kotlin",
    "lines": 5645,
-   "pct": 0.2
-  },
-  {
-   "name": "Swift",
-   "lines": 1744,
-   "pct": 0.1
-  },
-  {
-   "name": "XAML",
-   "lines": 1537,
    "pct": 0.0
   },
   {
    "name": "Batch",
-   "lines": 1108,
+   "lines": 3844,
    "pct": 0.0
   },
   {
-   "name": "C",
-   "lines": 759,
+   "name": "XAML",
+   "lines": 1537,
    "pct": 0.0
   },
   {
@@ -158,7 +158,7 @@
    },
    {
     "month": "2026-12",
-    "commits": 272
+    "commits": 276
    }
   ],
   "dailyCommits": [
@@ -457,13 +457,17 @@
    {
     "date": "2026-12-10",
     "commits": 1
+   },
+   {
+    "date": "2026-12-11",
+    "commits": 4
    }
   ],
-  "totalCommits": 3165,
+  "totalCommits": 3169,
   "firstMonth": "2025-03",
   "lastMonth": "2026-12",
   "firstDay": "2025-03-17",
-  "lastDay": "2026-12-10"
+  "lastDay": "2026-12-11"
  },
  "projects": [
   {
@@ -475,11 +479,11 @@
    "topLanguages": [
     {
      "name": "C#",
-     "lines": 2083
+     "lines": 2263
     }
    ],
-   "codeLines": 2083,
-   "treeLines": 2210,
+   "codeLines": 2263,
+   "treeLines": 2390,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": null,
@@ -2106,6 +2110,37 @@
    "group": "featured"
   },
   {
+   "name": "runtime",
+   "url": "https://github.com/SENESO/runtime",
+   "visibility": "Public",
+   "summary": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
+   "primaryLanguage": null,
+   "topLanguages": [
+    {
+     "name": "C#",
+     "lines": 7656624
+    },
+    {
+     "name": "C++",
+     "lines": 1232330
+    },
+    {
+     "name": "C/C++ Header",
+     "lines": 494389
+    }
+   ],
+   "codeLines": 9953211,
+   "treeLines": 12941993,
+   "locSource": "github-clone",
+   "license": null,
+   "tests": null,
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-11T12:38:03Z",
+   "updatedAt": "2026-12-11T12:38:04Z",
+   "group": "library"
+  },
+  {
    "name": "sada-platform",
    "url": "https://github.com/SENESO/sada-platform",
    "visibility": "Private",
@@ -2167,7 +2202,7 @@
     }
    ],
    "codeLines": 1553,
-   "treeLines": 4103,
+   "treeLines": 4107,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
