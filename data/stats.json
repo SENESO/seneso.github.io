@@ -1,35 +1,35 @@
 {
- "generatedAt": "2026-12-11T15:09:29Z",
+ "generatedAt": "2026-12-12T09:37:41Z",
  "owner": "SENESO",
  "totals": {
-  "repositories": 79,
-  "public": 72,
+  "repositories": 81,
+  "public": 74,
   "private": 7,
-  "codeLines": 13419482,
-  "commits": 3169,
+  "codeLines": 13667501,
+  "commits": 3174,
   "languages": 22,
   "mergedPRs": 5
  },
  "languages": [
   {
    "name": "C#",
-   "lines": 10173055,
-   "pct": 75.8
+   "lines": 10376274,
+   "pct": 75.9
   },
   {
    "name": "C++",
-   "lines": 1373459,
-   "pct": 10.2
+   "lines": 1373663,
+   "pct": 10.1
   },
   {
    "name": "C/C++ Header",
-   "lines": 564361,
-   "pct": 4.2
+   "lines": 564435,
+   "pct": 4.1
   },
   {
    "name": "C",
-   "lines": 469375,
-   "pct": 3.5
+   "lines": 470021,
+   "pct": 3.4
   },
   {
    "name": "Rust",
@@ -42,43 +42,43 @@
    "pct": 1.4
   },
   {
+   "name": "Python",
+   "lines": 98501,
+   "pct": 0.7
+  },
+  {
    "name": "PHP",
    "lines": 87089,
    "pct": 0.6
   },
   {
-   "name": "Python",
-   "lines": 80376,
-   "pct": 0.6
-  },
-  {
-   "name": "JavaScript",
-   "lines": 49132,
+   "name": "Razor",
+   "lines": 59754,
    "pct": 0.4
   },
   {
-   "name": "Razor",
-   "lines": 45545,
-   "pct": 0.3
+   "name": "JavaScript",
+   "lines": 49793,
+   "pct": 0.4
   },
   {
    "name": "PowerShell",
-   "lines": 31692,
-   "pct": 0.2
+   "lines": 35398,
+   "pct": 0.3
   },
   {
    "name": "Shell",
-   "lines": 28709,
+   "lines": 32948,
    "pct": 0.2
   },
   {
    "name": "CSS",
-   "lines": 17950,
-   "pct": 0.1
+   "lines": 20599,
+   "pct": 0.2
   },
   {
    "name": "HTML",
-   "lines": 14936,
+   "lines": 15078,
    "pct": 0.1
   },
   {
@@ -108,12 +108,12 @@
   },
   {
    "name": "Batch",
-   "lines": 3844,
+   "lines": 3874,
    "pct": 0.0
   },
   {
    "name": "XAML",
-   "lines": 1537,
+   "lines": 1652,
    "pct": 0.0
   },
   {
@@ -158,7 +158,7 @@
    },
    {
     "month": "2026-12",
-    "commits": 276
+    "commits": 281
    }
   ],
   "dailyCommits": [
@@ -460,14 +460,18 @@
    },
    {
     "date": "2026-12-11",
+    "commits": 5
+   },
+   {
+    "date": "2026-12-12",
     "commits": 4
    }
   ],
-  "totalCommits": 3169,
+  "totalCommits": 3174,
   "firstMonth": "2025-03",
   "lastMonth": "2026-12",
   "firstDay": "2025-03-17",
-  "lastDay": "2026-12-11"
+  "lastDay": "2026-12-12"
  },
  "projects": [
   {
@@ -479,11 +483,11 @@
    "topLanguages": [
     {
      "name": "C#",
-     "lines": 2263
+     "lines": 2564
     }
    ],
-   "codeLines": 2263,
-   "treeLines": 2390,
+   "codeLines": 2564,
+   "treeLines": 2693,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": null,
@@ -2029,6 +2033,37 @@
    "group": "library"
   },
   {
+   "name": "performance",
+   "url": "https://github.com/SENESO/performance",
+   "visibility": "Public",
+   "summary": "This repo contains benchmarks used for testing the performance of all .NET Runtimes",
+   "primaryLanguage": "F#",
+   "topLanguages": [
+    {
+     "name": "C#",
+     "lines": 201238
+    },
+    {
+     "name": "Python",
+     "lines": 18125
+    },
+    {
+     "name": "Razor",
+     "lines": 14209
+    }
+   ],
+   "codeLines": 245986,
+   "treeLines": 1386072,
+   "locSource": "github-clone",
+   "license": null,
+   "tests": null,
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-12T07:33:56Z",
+   "updatedAt": "2026-12-12T08:36:44Z",
+   "group": "library"
+  },
+  {
    "name": "qasir",
    "url": "https://github.com/SENESO/qasir",
    "visibility": "Public",
@@ -2202,7 +2237,7 @@
     }
    ],
    "codeLines": 1553,
-   "treeLines": 4107,
+   "treeLines": 4142,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
@@ -2418,6 +2453,33 @@
    "forks": 0,
    "createdAt": "2025-03-21T08:38:16Z",
    "updatedAt": "2026-12-06T05:32:51Z",
+   "group": "library"
+  },
+  {
+   "name": "websocket-server-csharp",
+   "url": "https://github.com/SENESO/websocket-server-csharp",
+   "visibility": "Public",
+   "summary": "A WebSocket server that implements the protocol itself: handshake, framing, fragmentation, control frames and the closing handshake, in C# with no WebSocket library.",
+   "primaryLanguage": "C#",
+   "topLanguages": [
+    {
+     "name": "C#",
+     "lines": 1680
+    },
+    {
+     "name": "HTML",
+     "lines": 52
+    }
+   ],
+   "codeLines": 1732,
+   "treeLines": 1953,
+   "locSource": "github-clone",
+   "license": "MIT",
+   "tests": null,
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-12T09:33:59Z",
+   "updatedAt": "2026-12-12T09:34:10Z",
    "group": "library"
   },
   {
