@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-16T08:36:29Z",
+ "generatedAt": "2026-12-16T21:08:41Z",
  "owner": "SENESO",
  "totals": {
-  "repositories": 82,
-  "public": 75,
+  "repositories": 83,
+  "public": 76,
   "private": 7,
-  "codeLines": 13715720,
-  "commits": 3331,
+  "codeLines": 13766492,
+  "commits": 3359,
   "languages": 22,
   "mergedPRs": 5
  },
  "languages": [
   {
    "name": "C#",
-   "lines": 10376294,
-   "pct": 75.7
+   "lines": 10377086,
+   "pct": 75.4
   },
   {
    "name": "C++",
@@ -43,7 +43,7 @@
   },
   {
    "name": "Python",
-   "lines": 120704,
+   "lines": 122084,
    "pct": 0.9
   },
   {
@@ -52,29 +52,29 @@
    "pct": 0.6
   },
   {
+   "name": "CSS",
+   "lines": 70743,
+   "pct": 0.5
+  },
+  {
    "name": "JavaScript",
-   "lines": 66690,
+   "lines": 70147,
    "pct": 0.5
   },
   {
    "name": "Razor",
-   "lines": 59754,
+   "lines": 60018,
    "pct": 0.4
   },
   {
    "name": "Shell",
-   "lines": 36456,
+   "lines": 36757,
    "pct": 0.3
   },
   {
    "name": "PowerShell",
    "lines": 35398,
    "pct": 0.3
-  },
-  {
-   "name": "CSS",
-   "lines": 26165,
-   "pct": 0.2
   },
   {
    "name": "HTML",
@@ -158,7 +158,7 @@
    },
    {
     "month": "2026-12",
-    "commits": 438
+    "commits": 466
    }
   ],
   "dailyCommits": [
@@ -480,10 +480,10 @@
    },
    {
     "date": "2026-12-16",
-    "commits": 39
+    "commits": 67
    }
   ],
-  "totalCommits": 3331,
+  "totalCommits": 3359,
   "firstMonth": "2025-03",
   "lastMonth": "2026-12",
   "firstDay": "2025-03-17",
@@ -1273,6 +1273,37 @@
    "forks": 0,
    "createdAt": "2026-12-07T09:56:23Z",
    "updatedAt": "2026-12-07T09:58:50Z",
+   "group": "course"
+  },
+  {
+   "name": "G-NET-91-MVC03",
+   "url": "https://github.com/SENESO/G-NET-91-MVC03",
+   "visibility": "Public",
+   "summary": "",
+   "primaryLanguage": "CSS",
+   "topLanguages": [
+    {
+     "name": "CSS",
+     "lines": 1558
+    },
+    {
+     "name": "C#",
+     "lines": 792
+    },
+    {
+     "name": "JavaScript",
+     "lines": 433
+    }
+   ],
+   "codeLines": 3047,
+   "treeLines": 64624,
+   "locSource": "github-clone",
+   "license": null,
+   "tests": null,
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-16T12:38:06Z",
+   "updatedAt": "2026-12-16T12:40:50Z",
    "group": "course"
   },
   {
@@ -2253,7 +2284,7 @@
     }
    ],
    "codeLines": 1553,
-   "treeLines": 4247,
+   "treeLines": 4251,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
@@ -2579,20 +2610,20 @@
    "primaryLanguage": "Python",
    "topLanguages": [
     {
+     "name": "CSS",
+     "lines": 48586
+    },
+    {
      "name": "Python",
-     "lines": 22203
+     "lines": 23583
     },
     {
      "name": "JavaScript",
-     "lines": 16897
-    },
-    {
-     "name": "CSS",
-     "lines": 5566
+     "lines": 19921
     }
    ],
-   "codeLines": 48199,
-   "treeLines": 95773,
+   "codeLines": 95924,
+   "treeLines": 168260,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
