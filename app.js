@@ -35,6 +35,7 @@
   }
 
   function badge(p) {
+    if (p.fork) return '<span class="badge badge--fork">Fork</span>';
     return p.visibility === 'Private'
       ? '<span class="badge badge--private">Private</span>'
       : '<span class="badge badge--public">Public</span>';

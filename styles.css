@@ -283,6 +283,7 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 clamp(1.1rem, 4vw, 2.4rem);
 }
 .badge--public { background: #eef3e6; color: #55663f; border: 1px solid #d3dbc6; }
 .badge--private { background: #f6ecdd; color: #8a6a1f; border: 1px solid #e8d9b8; }
+.badge--fork { background: #eef0f2; color: #5b6470; border: 1px solid #d8dde2; }
 .badge--merged { background: #ece7f5; color: #5b4a86; border: 1px solid #d8cff0; }
 
 /* ---------- project index ---------- */

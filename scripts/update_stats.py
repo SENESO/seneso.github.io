@@ -322,9 +322,12 @@ def main():
             loc_source = 'unavailable'
         code_lines = sum(langs.values())
         if loc_source != 'unavailable':
-            total_loc += code_lines
-            for k, v in langs.items():
-                lang_total[k] = lang_total.get(k, 0) + v
+            # Forks are upstream code: listed in the index, but their lines
+            # must not inflate the owner's totals or language mix.
+            if not repo.get('fork'):
+                total_loc += code_lines
+                for k, v in langs.items():
+                    lang_total[k] = lang_total.get(k, 0) + v
             for k, v in months.items():
                 activity[k] = activity.get(k, 0) + v
             for k, v in days.items():
@@ -352,6 +355,7 @@ def main():
             'createdAt': repo.get('created_at'),
             'updatedAt': repo.get('updated_at'),
             'group': group,
+            'fork': bool(repo.get('fork')),
         })
 
     languages = [{'name': k, 'lines': v,
