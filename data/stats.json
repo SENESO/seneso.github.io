@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-23T13:51:33Z",
+ "generatedAt": "2026-12-23T22:58:35Z",
  "owner": "SENESO",
  "totals": {
-  "repositories": 84,
-  "public": 77,
+  "repositories": 85,
+  "public": 78,
   "private": 7,
-  "codeLines": 1251341,
-  "commits": 3199,
+  "codeLines": 1258282,
+  "commits": 3200,
   "languages": 19,
   "mergedPRs": 5
  },
  "languages": [
   {
    "name": "C#",
-   "lines": 756904,
-   "pct": 60.5
+   "lines": 759692,
+   "pct": 60.4
   },
   {
    "name": "TypeScript",
    "lines": 122591,
-   "pct": 9.8
+   "pct": 9.7
   },
   {
    "name": "C++",
@@ -29,7 +29,7 @@
   {
    "name": "PHP",
    "lines": 87089,
-   "pct": 7.0
+   "pct": 6.9
   },
   {
    "name": "C/C++ Header",
@@ -38,18 +38,18 @@
   },
   {
    "name": "Python",
-   "lines": 48896,
+   "lines": 49317,
    "pct": 3.9
   },
   {
    "name": "JavaScript",
-   "lines": 28523,
+   "lines": 28953,
    "pct": 2.3
   },
   {
    "name": "CSS",
-   "lines": 9640,
-   "pct": 0.8
+   "lines": 11140,
+   "pct": 0.9
   },
   {
    "name": "T-SQL",
@@ -64,11 +64,16 @@
   {
    "name": "Kotlin",
    "lines": 5645,
-   "pct": 0.5
+   "pct": 0.4
   },
   {
    "name": "Shell",
-   "lines": 2354,
+   "lines": 2944,
+   "pct": 0.2
+  },
+  {
+   "name": "Razor",
+   "lines": 2691,
    "pct": 0.2
   },
   {
@@ -79,11 +84,6 @@
   {
    "name": "Swift",
    "lines": 1744,
-   "pct": 0.1
-  },
-  {
-   "name": "Razor",
-   "lines": 1479,
    "pct": 0.1
   },
   {
@@ -143,7 +143,7 @@
    },
    {
     "month": "2026-12",
-    "commits": 306
+    "commits": 307
    }
   ],
   "dailyCommits": [
@@ -473,10 +473,10 @@
    },
    {
     "date": "2026-12-23",
-    "commits": 6
+    "commits": 7
    }
   ],
-  "totalCommits": 3199,
+  "totalCommits": 3200,
   "firstMonth": "2025-03",
   "lastMonth": "2026-12",
   "firstDay": "2025-03-17",
@@ -1360,6 +1360,38 @@
    "forks": 0,
    "createdAt": "2026-12-20T17:48:31Z",
    "updatedAt": "2026-12-20T17:57:22Z",
+   "group": "course",
+   "fork": false
+  },
+  {
+   "name": "G-NET-91-MVC05",
+   "url": "https://github.com/SENESO/G-NET-91-MVC05",
+   "visibility": "Public",
+   "summary": "",
+   "primaryLanguage": "C#",
+   "topLanguages": [
+    {
+     "name": "C#",
+     "lines": 2788
+    },
+    {
+     "name": "CSS",
+     "lines": 1500
+    },
+    {
+     "name": "Razor",
+     "lines": 1212
+    }
+   ],
+   "codeLines": 5930,
+   "treeLines": 67252,
+   "locSource": "github-clone",
+   "license": null,
+   "tests": null,
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-23T16:18:31Z",
+   "updatedAt": "2026-12-23T16:25:30Z",
    "group": "course",
    "fork": false
   },
@@ -2378,7 +2410,7 @@
     }
    ],
    "codeLines": 2373,
-   "treeLines": 5442,
+   "treeLines": 5515,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
@@ -2714,26 +2746,26 @@
    "url": "https://github.com/SENESO/Zient",
    "visibility": "Public",
    "summary": "",
-   "primaryLanguage": "Makefile",
+   "primaryLanguage": "Python",
    "topLanguages": [
     {
      "name": "Python",
-     "lines": 604
+     "lines": 1025
     },
     {
      "name": "Shell",
-     "lines": 428
+     "lines": 1018
     }
    ],
-   "codeLines": 1032,
-   "treeLines": 4227,
+   "codeLines": 2043,
+   "treeLines": 6252,
    "locSource": "github-clone",
    "license": "See LICENSE",
    "tests": null,
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-12-13T09:01:54Z",
-   "updatedAt": "2026-12-22T12:27:49Z",
+   "updatedAt": "2026-12-23T15:21:03Z",
    "group": "library",
    "fork": false
   }
@@ -2781,6 +2813,22 @@
   }
  ],
  "recentActivity": [
+  {
+   "type": "commit",
+   "title": "Add Generic Repository, Membership, Attachment Service and Session modules",
+   "repo": "SENESO/G-NET-91-MVC05",
+   "url": "https://github.com/SENESO/G-NET-91-MVC05/commit/5cfed9479859426b2095a80d8983a315440d005d",
+   "date": "2026-12-23T16:16:58.000Z"
+  },
+  {
+   "type": "pr",
+   "title": "Dispose the change token registration outside the lock in DataSourceDependentCache",
+   "repo": "dotnet/aspnetcore",
+   "url": "https://github.com/dotnet/aspnetcore/pull/71106",
+   "date": "2026-12-23T13:58:11Z",
+   "state": "open",
+   "number": 71106
+  },
   {
    "type": "commit",
    "title": "feat: project modals, index search/filter/sort, Ctrl+K palette, dark theme, micro-interactions",
@@ -2834,15 +2882,6 @@
   },
   {
    "type": "pr",
-   "title": "Dispose the change token registration outside the lock in DataSourceDependentCache",
-   "repo": "dotnet/aspnetcore",
-   "url": "https://github.com/dotnet/aspnetcore/pull/71106",
-   "date": "2026-12-18T23:56:31Z",
-   "state": "open",
-   "number": 71106
-  },
-  {
-   "type": "pr",
    "title": "Add contended MemoryCache benchmarks with a size limit",
    "repo": "dotnet/performance",
    "url": "https://github.com/dotnet/performance/pull/5374",
@@ -2865,15 +2904,6 @@
    "date": "2026-12-16T10:57:31Z",
    "state": "closed",
    "number": 139181
-  },
-  {
-   "type": "pr",
-   "title": "Dispose endpoint rate limiter on application shutdown",
-   "repo": "dotnet/aspnetcore",
-   "url": "https://github.com/dotnet/aspnetcore/pull/69914",
-   "date": "2026-12-15T07:30:57Z",
-   "state": "open",
-   "number": 69914
   }
  ]
 }
