@@ -1,119 +1,104 @@
 {
- "generatedAt": "2026-12-23T06:03:03Z",
+ "generatedAt": "2026-12-23T13:51:33Z",
  "owner": "SENESO",
  "totals": {
   "repositories": 84,
   "public": 77,
   "private": 7,
-  "codeLines": 13676171,
-  "commits": 3193,
-  "languages": 22,
+  "codeLines": 1251341,
+  "commits": 3199,
+  "languages": 19,
   "mergedPRs": 5
  },
  "languages": [
   {
    "name": "C#",
-   "lines": 10379101,
-   "pct": 75.9
-  },
-  {
-   "name": "C++",
-   "lines": 1373663,
-   "pct": 10.0
-  },
-  {
-   "name": "C/C++ Header",
-   "lines": 564435,
-   "pct": 4.1
-  },
-  {
-   "name": "C",
-   "lines": 470021,
-   "pct": 3.4
-  },
-  {
-   "name": "Rust",
-   "lines": 242811,
-   "pct": 1.8
+   "lines": 756904,
+   "pct": 60.5
   },
   {
    "name": "TypeScript",
-   "lines": 189758,
-   "pct": 1.4
+   "lines": 122591,
+   "pct": 9.8
   },
   {
-   "name": "Python",
-   "lines": 98860,
-   "pct": 0.7
+   "name": "C++",
+   "lines": 111872,
+   "pct": 8.9
   },
   {
    "name": "PHP",
    "lines": 87089,
-   "pct": 0.6
+   "pct": 7.0
   },
   {
-   "name": "Razor",
-   "lines": 60911,
-   "pct": 0.4
+   "name": "C/C++ Header",
+   "lines": 56251,
+   "pct": 4.5
+  },
+  {
+   "name": "Python",
+   "lines": 48896,
+   "pct": 3.9
   },
   {
    "name": "JavaScript",
-   "lines": 50656,
-   "pct": 0.4
-  },
-  {
-   "name": "PowerShell",
-   "lines": 35398,
-   "pct": 0.3
-  },
-  {
-   "name": "Shell",
-   "lines": 33354,
-   "pct": 0.2
+   "lines": 28523,
+   "pct": 2.3
   },
   {
    "name": "CSS",
-   "lines": 23657,
-   "pct": 0.2
-  },
-  {
-   "name": "HTML",
-   "lines": 15078,
-   "pct": 0.1
-  },
-  {
-   "name": "Swift",
-   "lines": 11496,
-   "pct": 0.1
-  },
-  {
-   "name": "Java",
-   "lines": 11122,
-   "pct": 0.1
+   "lines": 9640,
+   "pct": 0.8
   },
   {
    "name": "T-SQL",
-   "lines": 9643,
-   "pct": 0.1
+   "lines": 8440,
+   "pct": 0.7
   },
   {
-   "name": "SCSS",
-   "lines": 7915,
-   "pct": 0.1
+   "name": "HTML",
+   "lines": 6309,
+   "pct": 0.5
   },
   {
    "name": "Kotlin",
    "lines": 5645,
-   "pct": 0.0
+   "pct": 0.5
   },
   {
-   "name": "Batch",
-   "lines": 3874,
-   "pct": 0.0
+   "name": "Shell",
+   "lines": 2354,
+   "pct": 0.2
+  },
+  {
+   "name": "PowerShell",
+   "lines": 1961,
+   "pct": 0.2
+  },
+  {
+   "name": "Swift",
+   "lines": 1744,
+   "pct": 0.1
+  },
+  {
+   "name": "Razor",
+   "lines": 1479,
+   "pct": 0.1
   },
   {
    "name": "XAML",
-   "lines": 1652,
+   "lines": 738,
+   "pct": 0.1
+  },
+  {
+   "name": "Batch",
+   "lines": 438,
+   "pct": 0.0
+  },
+  {
+   "name": "C",
+   "lines": 435,
    "pct": 0.0
   },
   {
@@ -158,7 +143,7 @@
    },
    {
     "month": "2026-12",
-    "commits": 300
+    "commits": 306
    }
   ],
   "dailyCommits": [
@@ -485,13 +470,17 @@
    {
     "date": "2026-12-20",
     "commits": 1
+   },
+   {
+    "date": "2026-12-23",
+    "commits": 6
    }
   ],
-  "totalCommits": 3193,
+  "totalCommits": 3199,
   "firstMonth": "2025-03",
   "lastMonth": "2026-12",
   "firstDay": "2025-03-17",
-  "lastDay": "2026-12-20"
+  "lastDay": "2026-12-23"
  },
  "projects": [
   {
@@ -515,7 +504,8 @@
    "forks": 0,
    "createdAt": "2026-11-30T10:31:49Z",
    "updatedAt": "2026-12-06T05:32:22Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "agaza",
@@ -538,7 +528,8 @@
    "forks": 0,
    "createdAt": "2026-11-25T11:59:56Z",
    "updatedAt": "2026-12-06T05:32:26Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "aspnetcore",
@@ -569,7 +560,8 @@
    "forks": 0,
    "createdAt": "2026-10-18T06:59:38Z",
    "updatedAt": "2026-10-18T06:59:38Z",
-   "group": "library"
+   "group": "library",
+   "fork": true
   },
   {
    "name": "aspnetcore-webapi-starter",
@@ -592,7 +584,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T08:48:20Z",
    "updatedAt": "2026-12-06T05:32:50Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "Bosta.Net",
@@ -615,7 +608,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T17:16:35Z",
    "updatedAt": "2026-12-06T05:32:45Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "C48-G-NET97-EXAM01",
@@ -638,7 +632,8 @@
    "forks": 0,
    "createdAt": "2026-09-17T10:20:41Z",
    "updatedAt": "2026-12-06T05:32:52Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "conquer-source",
@@ -669,7 +664,8 @@
    "forks": 0,
    "createdAt": "2026-11-05T20:09:19Z",
    "updatedAt": "2026-11-06T18:44:59Z",
-   "group": "private"
+   "group": "private",
+   "fork": false
   },
   {
    "name": "cron-csharp",
@@ -692,7 +688,8 @@
    "forks": 0,
    "createdAt": "2026-11-25T12:28:43Z",
    "updatedAt": "2026-12-06T05:32:26Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "csharp-design-patterns",
@@ -715,7 +712,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T08:48:36Z",
    "updatedAt": "2026-12-06T05:32:44Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "Dapper",
@@ -746,7 +744,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T16:43:37Z",
    "updatedAt": "2026-10-08T16:43:38Z",
-   "group": "library"
+   "group": "library",
+   "fork": true
   },
   {
    "name": "DapperAOT",
@@ -777,7 +776,8 @@
    "forks": 0,
    "createdAt": "2026-11-24T22:36:30Z",
    "updatedAt": "2026-11-24T22:36:31Z",
-   "group": "library"
+   "group": "library",
+   "fork": true
   },
   {
    "name": "developer-signal",
@@ -800,7 +800,8 @@
    "forks": 0,
    "createdAt": "2026-11-29T05:54:55Z",
    "updatedAt": "2026-12-06T05:32:23Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "durable-execution-dotnet",
@@ -827,7 +828,8 @@
    "forks": 0,
    "createdAt": "2026-11-07T14:55:49Z",
    "updatedAt": "2026-12-06T05:32:36Z",
-   "group": "featured"
+   "group": "featured",
+   "fork": false
   },
   {
    "name": "EfCore.Differential",
@@ -850,7 +852,8 @@
    "forks": 0,
    "createdAt": "2026-10-19T06:58:02Z",
    "updatedAt": "2026-10-19T06:58:10Z",
-   "group": "private"
+   "group": "private",
+   "fork": false
   },
   {
    "name": "EgyptId.Net",
@@ -873,7 +876,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T12:47:29Z",
    "updatedAt": "2026-10-13T22:40:53Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "eso-agent",
@@ -904,7 +908,8 @@
    "forks": 0,
    "createdAt": "2026-11-18T16:34:19Z",
    "updatedAt": "2026-12-06T05:32:33Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "EtaInvoice.Net",
@@ -927,7 +932,8 @@
    "forks": 1,
    "createdAt": "2026-10-08T12:43:45Z",
    "updatedAt": "2026-10-13T22:43:45Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "farq",
@@ -950,7 +956,8 @@
    "forks": 0,
    "createdAt": "2026-11-25T13:08:21Z",
    "updatedAt": "2026-12-06T05:32:24Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "Fawry.Net",
@@ -973,7 +980,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T12:40:53Z",
    "updatedAt": "2026-10-13T22:39:47Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "fluentassertions",
@@ -1004,7 +1012,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T20:23:55Z",
    "updatedAt": "2026-10-08T20:23:55Z",
-   "group": "library"
+   "group": "library",
+   "fork": true
   },
   {
    "name": "FluentEmail",
@@ -1031,7 +1040,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T08:45:45Z",
    "updatedAt": "2026-10-13T22:48:58Z",
-   "group": "library"
+   "group": "library",
+   "fork": true
   },
   {
    "name": "G-NET-91-DB03",
@@ -1054,7 +1064,8 @@
    "forks": 0,
    "createdAt": "2026-10-04T02:48:50Z",
    "updatedAt": "2026-12-06T05:32:51Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET-91-DB04",
@@ -1077,7 +1088,8 @@
    "forks": 0,
    "createdAt": "2026-11-05T21:31:52Z",
    "updatedAt": "2026-12-06T05:32:40Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET-91-EF01",
@@ -1100,7 +1112,8 @@
    "forks": 0,
    "createdAt": "2026-11-02T06:32:00Z",
    "updatedAt": "2026-12-06T05:32:41Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET-91-EF02",
@@ -1123,7 +1136,8 @@
    "forks": 0,
    "createdAt": "2026-11-16T11:50:46Z",
    "updatedAt": "2026-12-06T05:32:35Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET-91-EF03",
@@ -1146,7 +1160,8 @@
    "forks": 0,
    "createdAt": "2026-11-17T16:28:52Z",
    "updatedAt": "2026-12-06T05:32:34Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET-91-EF04",
@@ -1169,7 +1184,8 @@
    "forks": 0,
    "createdAt": "2026-11-22T13:29:36Z",
    "updatedAt": "2026-12-06T05:35:23Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET-91-Linq01",
@@ -1192,7 +1208,8 @@
    "forks": 0,
    "createdAt": "2026-10-27T12:58:32Z",
    "updatedAt": "2026-12-06T05:35:23Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET-91-Linq02",
@@ -1215,7 +1232,8 @@
    "forks": 0,
    "createdAt": "2026-11-02T06:31:33Z",
    "updatedAt": "2026-12-06T05:32:42Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET-91-MVC01",
@@ -1246,7 +1264,8 @@
    "forks": 0,
    "createdAt": "2026-11-28T03:47:40Z",
    "updatedAt": "2026-12-06T05:32:24Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET-91-MVC02",
@@ -1277,7 +1296,8 @@
    "forks": 0,
    "createdAt": "2026-12-07T09:56:23Z",
    "updatedAt": "2026-12-07T09:58:50Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET-91-MVC03",
@@ -1308,7 +1328,8 @@
    "forks": 0,
    "createdAt": "2026-12-16T12:38:06Z",
    "updatedAt": "2026-12-16T12:40:50Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET-91-MVC04",
@@ -1339,7 +1360,8 @@
    "forks": 0,
    "createdAt": "2026-12-20T17:48:31Z",
    "updatedAt": "2026-12-20T17:57:22Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET97-ADVC-Assignment-1",
@@ -1362,7 +1384,8 @@
    "forks": 0,
    "createdAt": "2026-09-02T20:54:33Z",
    "updatedAt": "2026-12-06T05:32:54Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET97-ADVC-Assignment-2",
@@ -1385,7 +1408,8 @@
    "forks": 0,
    "createdAt": "2026-09-02T21:59:14Z",
    "updatedAt": "2026-12-06T05:32:55Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET97-ADVC-Assignment-3",
@@ -1408,7 +1432,8 @@
    "forks": 0,
    "createdAt": "2026-09-17T10:51:41Z",
    "updatedAt": "2026-12-06T05:32:56Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET97-C-Basics01-Assignment-2",
@@ -1431,7 +1456,8 @@
    "forks": 0,
    "createdAt": "2026-07-17T20:59:48Z",
    "updatedAt": "2026-12-06T05:32:57Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET97-C-Basics01-Assignment-3",
@@ -1454,7 +1480,8 @@
    "forks": 0,
    "createdAt": "2026-07-28T10:00:47Z",
    "updatedAt": "2026-12-06T05:32:58Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET97-C-Basics01-Assignment-4",
@@ -1477,7 +1504,8 @@
    "forks": 0,
    "createdAt": "2026-07-29T19:45:47Z",
    "updatedAt": "2026-12-06T05:40:04Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET97-C-Basics01-Assignment-5",
@@ -1500,7 +1528,8 @@
    "forks": 0,
    "createdAt": "2026-08-03T19:53:13Z",
    "updatedAt": "2026-12-06T05:33:00Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET97-OOP-Assignment-1",
@@ -1523,7 +1552,8 @@
    "forks": 0,
    "createdAt": "2026-08-11T18:17:24Z",
    "updatedAt": "2026-12-06T05:33:01Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET97-OOP-Assignment-2",
@@ -1546,7 +1576,8 @@
    "forks": 0,
    "createdAt": "2026-08-12T18:50:03Z",
    "updatedAt": "2026-12-06T05:33:02Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET97-OOP-Assignment-3",
@@ -1569,7 +1600,8 @@
    "forks": 0,
    "createdAt": "2026-08-20T17:20:30Z",
    "updatedAt": "2026-12-06T05:33:03Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET97-OOP-Assignment-4",
@@ -1592,7 +1624,8 @@
    "forks": 0,
    "createdAt": "2026-08-26T14:26:31Z",
    "updatedAt": "2026-12-06T05:33:03Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "G-NET97-OOP-Assignment-5",
@@ -1615,7 +1648,8 @@
    "forks": 0,
    "createdAt": "2026-08-27T18:03:47Z",
    "updatedAt": "2026-12-06T05:33:05Z",
-   "group": "course"
+   "group": "course",
+   "fork": false
   },
   {
    "name": "Geidea.Net",
@@ -1638,7 +1672,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T17:20:03Z",
    "updatedAt": "2026-12-06T05:32:46Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "Hangfire",
@@ -1669,7 +1704,8 @@
    "forks": 0,
    "createdAt": "2026-10-19T06:53:29Z",
    "updatedAt": "2026-10-19T06:53:30Z",
-   "group": "library"
+   "group": "library",
+   "fork": true
   },
   {
    "name": "ivmp-platform",
@@ -1700,7 +1736,8 @@
    "forks": 0,
    "createdAt": "2026-10-23T08:29:47Z",
    "updatedAt": "2026-11-08T16:49:49Z",
-   "group": "private"
+   "group": "private",
+   "fork": false
   },
   {
    "name": "ivmp-t4",
@@ -1723,7 +1760,8 @@
    "forks": 0,
    "createdAt": "2026-10-24T05:52:14Z",
    "updatedAt": "2026-12-06T05:32:43Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "khan-store",
@@ -1754,7 +1792,8 @@
    "forks": 0,
    "createdAt": "2026-11-25T10:13:00Z",
    "updatedAt": "2026-12-06T05:32:29Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "lsm-storage-engine",
@@ -1777,7 +1816,8 @@
    "forks": 0,
    "createdAt": "2026-11-07T14:53:35Z",
    "updatedAt": "2026-12-06T05:32:37Z",
-   "group": "featured"
+   "group": "featured",
+   "fork": false
   },
   {
    "name": "majlis",
@@ -1808,7 +1848,8 @@
    "forks": 0,
    "createdAt": "2026-11-25T10:25:59Z",
    "updatedAt": "2026-12-06T05:32:28Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "mandarin",
@@ -1839,7 +1880,8 @@
    "forks": 0,
    "createdAt": "2026-10-10T06:03:17Z",
    "updatedAt": "2026-10-18T08:20:21Z",
-   "group": "private"
+   "group": "private",
+   "fork": false
   },
   {
    "name": "mandarin-player",
@@ -1870,7 +1912,8 @@
    "forks": 0,
    "createdAt": "2026-10-20T08:03:12Z",
    "updatedAt": "2026-11-18T20:14:52Z",
-   "group": "private"
+   "group": "private",
+   "fork": false
   },
   {
    "name": "mandarin-player-updates",
@@ -1888,7 +1931,8 @@
    "forks": 0,
    "createdAt": "2026-10-21T03:10:49Z",
    "updatedAt": "2026-12-06T05:32:43Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "memcached-csharp",
@@ -1911,7 +1955,8 @@
    "forks": 0,
    "createdAt": "2026-11-07T12:37:06Z",
    "updatedAt": "2026-12-06T05:32:38Z",
-   "group": "featured"
+   "group": "featured",
+   "fork": false
   },
   {
    "name": "message-queue-csharp",
@@ -1934,7 +1979,8 @@
    "forks": 0,
    "createdAt": "2026-11-24T23:01:47Z",
    "updatedAt": "2026-12-06T05:32:29Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "muntada",
@@ -1965,7 +2011,8 @@
    "forks": 0,
    "createdAt": "2026-12-06T05:25:27Z",
    "updatedAt": "2026-12-06T05:32:21Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "nabd",
@@ -1996,7 +2043,8 @@
    "forks": 0,
    "createdAt": "2026-11-25T10:33:22Z",
    "updatedAt": "2026-12-06T05:32:28Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "NetSparkle",
@@ -2027,7 +2075,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T09:16:49Z",
    "updatedAt": "2026-10-08T09:16:50Z",
-   "group": "library"
+   "group": "library",
+   "fork": true
   },
   {
    "name": "notion-clone",
@@ -2058,7 +2107,8 @@
    "forks": 1,
    "createdAt": "2025-03-17T21:29:57Z",
    "updatedAt": "2026-12-06T05:32:48Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "Paymob.Net",
@@ -2081,7 +2131,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T12:22:50Z",
    "updatedAt": "2026-10-13T22:50:29Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "pdfcraft",
@@ -2112,7 +2163,8 @@
    "forks": 0,
    "createdAt": "2026-10-18T06:57:31Z",
    "updatedAt": "2026-10-18T06:57:31Z",
-   "group": "library"
+   "group": "library",
+   "fork": true
   },
   {
    "name": "performance",
@@ -2143,7 +2195,8 @@
    "forks": 0,
    "createdAt": "2026-12-12T07:33:56Z",
    "updatedAt": "2026-12-12T08:36:44Z",
-   "group": "library"
+   "group": "library",
+   "fork": true
   },
   {
    "name": "qasir",
@@ -2170,7 +2223,8 @@
    "forks": 0,
    "createdAt": "2026-11-25T12:49:17Z",
    "updatedAt": "2026-12-06T05:32:25Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "rate-limiter-csharp",
@@ -2193,7 +2247,8 @@
    "forks": 0,
    "createdAt": "2026-11-25T11:55:56Z",
    "updatedAt": "2026-12-06T05:32:27Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "redis-csharp",
@@ -2224,7 +2279,8 @@
    "forks": 0,
    "createdAt": "2026-11-07T14:57:38Z",
    "updatedAt": "2026-12-06T05:32:37Z",
-   "group": "featured"
+   "group": "featured",
+   "fork": false
   },
   {
    "name": "runtime",
@@ -2255,7 +2311,8 @@
    "forks": 0,
    "createdAt": "2026-12-11T12:38:03Z",
    "updatedAt": "2026-12-11T12:38:04Z",
-   "group": "library"
+   "group": "library",
+   "fork": true
   },
   {
    "name": "sada-platform",
@@ -2278,7 +2335,8 @@
    "forks": 0,
    "createdAt": "2026-11-13T11:36:10Z",
    "updatedAt": "2026-11-13T11:37:52Z",
-   "group": "private"
+   "group": "private",
+   "fork": false
   },
   {
    "name": "SENESO",
@@ -2296,7 +2354,8 @@
    "forks": 0,
    "createdAt": "2023-06-29T17:35:59Z",
    "updatedAt": "2026-10-08T18:41:30Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "seneso.github.io",
@@ -2307,19 +2366,19 @@
    "topLanguages": [
     {
      "name": "CSS",
-     "lines": 486
+     "lines": 795
     },
     {
      "name": "JavaScript",
-     "lines": 415
+     "lines": 759
     },
     {
      "name": "Python",
-     "lines": 373
+     "lines": 443
     }
    ],
-   "codeLines": 1553,
-   "treeLines": 4313,
+   "codeLines": 2373,
+   "treeLines": 5442,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
@@ -2327,7 +2386,8 @@
    "forks": 0,
    "createdAt": "2026-11-18T16:34:43Z",
    "updatedAt": "2026-12-06T05:32:32Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "Social-Media-Manager",
@@ -2354,7 +2414,8 @@
    "forks": 0,
    "createdAt": "2025-04-11T12:49:42Z",
    "updatedAt": "2026-12-06T05:32:49Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "spaced-repetition-trainer",
@@ -2377,7 +2438,8 @@
    "forks": 0,
    "createdAt": "2026-11-21T09:48:03Z",
    "updatedAt": "2026-12-06T05:32:31Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "spectre.console",
@@ -2404,7 +2466,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T19:15:34Z",
    "updatedAt": "2026-10-08T19:15:35Z",
-   "group": "library"
+   "group": "library",
+   "fork": true
   },
   {
    "name": "SpotX",
@@ -2435,7 +2498,8 @@
    "forks": 0,
    "createdAt": "2025-09-26T05:56:22Z",
    "updatedAt": "2026-10-09T06:03:10Z",
-   "group": "private"
+   "group": "private",
+   "fork": false
   },
   {
    "name": "sqlserver-query-toolbox",
@@ -2458,7 +2522,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T08:48:17Z",
    "updatedAt": "2026-12-06T05:32:44Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "Swashbuckle.AspNetCore",
@@ -2489,7 +2554,8 @@
    "forks": 0,
    "createdAt": "2026-10-09T05:20:23Z",
    "updatedAt": "2026-10-09T05:20:23Z",
-   "group": "library"
+   "group": "library",
+   "fork": true
   },
   {
    "name": "TapPayments.Net",
@@ -2512,7 +2578,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T17:15:34Z",
    "updatedAt": "2026-12-06T05:32:47Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "Titan",
@@ -2535,7 +2602,8 @@
    "forks": 0,
    "createdAt": "2025-03-21T08:38:16Z",
    "updatedAt": "2026-12-06T05:32:51Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "websocket-server-csharp",
@@ -2562,7 +2630,8 @@
    "forks": 0,
    "createdAt": "2026-12-12T09:33:59Z",
    "updatedAt": "2026-12-12T09:34:10Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "WhatsAppCloud.Net",
@@ -2585,7 +2654,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T12:17:23Z",
    "updatedAt": "2026-10-13T22:41:43Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "WolfEngine",
@@ -2612,7 +2682,8 @@
    "forks": 0,
    "createdAt": "2026-11-06T10:44:05Z",
    "updatedAt": "2026-12-06T05:32:39Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "Zatca.Net",
@@ -2635,7 +2706,8 @@
    "forks": 0,
    "createdAt": "2026-10-08T12:44:01Z",
    "updatedAt": "2026-10-13T22:40:06Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   },
   {
    "name": "Zient",
@@ -2645,24 +2717,25 @@
    "primaryLanguage": "Makefile",
    "topLanguages": [
     {
-     "name": "Shell",
-     "lines": 406
+     "name": "Python",
+     "lines": 604
     },
     {
-     "name": "Python",
-     "lines": 359
+     "name": "Shell",
+     "lines": 428
     }
    ],
-   "codeLines": 765,
-   "treeLines": 3640,
+   "codeLines": 1032,
+   "treeLines": 4227,
    "locSource": "github-clone",
-   "license": "GPL-3.0",
+   "license": "See LICENSE",
    "tests": null,
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-12-13T09:01:54Z",
    "updatedAt": "2026-12-22T12:27:49Z",
-   "group": "library"
+   "group": "library",
+   "fork": false
   }
  ],
  "openSource": [
@@ -2708,6 +2781,20 @@
   }
  ],
  "recentActivity": [
+  {
+   "type": "commit",
+   "title": "feat: project modals, index search/filter/sort, Ctrl+K palette, dark theme, micro-interactions",
+   "repo": "SENESO/seneso.github.io",
+   "url": "https://github.com/SENESO/seneso.github.io/commit/37eae14dc52593797048f7eb75878c5f7b8c18ca",
+   "date": "2026-12-23T12:44:43.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "feat: flagship trio, live activity board, golden emblem motion",
+   "repo": "SENESO/seneso.github.io",
+   "url": "https://github.com/SENESO/seneso.github.io/commit/4d48453147ab4251f754d7ca424c57b5ea18d87f",
+   "date": "2026-12-23T12:38:53.000+02:00"
+  },
   {
    "type": "commit",
    "title": "fix: CV degree wording (Management Information Systems)",
@@ -2787,20 +2874,6 @@
    "date": "2026-12-15T07:30:57Z",
    "state": "open",
    "number": 69914
-  },
-  {
-   "type": "commit",
-   "title": "Implement a WebSocket server without a WebSocket library",
-   "repo": "SENESO/websocket-server-csharp",
-   "url": "https://github.com/SENESO/websocket-server-csharp/commit/361b7edd6e1b838862e1c80b9237b2f73aae9345",
-   "date": "2026-12-12T11:34:04.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "Solve day 12",
-   "repo": "SENESO/advent-of-code-2026",
-   "url": "https://github.com/SENESO/advent-of-code-2026/commit/b20fe23269adca47895b075cb381031dbd305ffa",
-   "date": "2026-12-12T07:43:54.000+02:00"
   }
  ]
 }
