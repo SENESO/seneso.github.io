@@ -511,3 +511,118 @@ html.js .reveal.is-in { opacity: 1; transform: none; }
   .topbar__name { font-size: .98rem; }
   .topbar__menu-btn { padding: .42rem .8rem; font-size: .86rem; }
 }
+
+/* ---------- golden emblem motion ---------- */
+.topbar__mark { position: relative; display: inline-block; }
+.topbar__mark img { position: relative; z-index: 1; animation: emblem-float 5s ease-in-out infinite; }
+.topbar__ring {
+  position: absolute; inset: -5px; border-radius: 50%;
+  background: conic-gradient(from 0deg, transparent 0 68%, var(--gold-soft) 82%, #e8cf8f 90%, transparent 100%);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1px));
+          mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1px));
+  animation: emblem-spin 7s linear infinite;
+}
+.topbar__brand:hover .topbar__mark img { animation-duration: 1.6s; }
+@keyframes emblem-spin { to { transform: rotate(360deg); } }
+@keyframes emblem-float {
+  0%, 100% { transform: translateY(0); filter: drop-shadow(0 0 0 rgba(200,167,90,0)); }
+  50% { transform: translateY(-2px); filter: drop-shadow(0 3px 7px rgba(169,127,47,.45)); }
+}
+.hero { position: relative; }
+.hero__emblem {
+  position: absolute; top: clamp(.5rem, 4vw, 2.5rem); right: clamp(-3rem, -2vw, 0rem);
+  width: clamp(220px, 34vw, 430px); height: auto; opacity: .14; pointer-events: none;
+  animation: emblem-drift 11s ease-in-out infinite;
+}
+@keyframes emblem-drift {
+  0%, 100% { transform: translateY(0) rotate(0deg); opacity: .12; }
+  50% { transform: translateY(-14px) rotate(1.2deg); opacity: .18; }
+}
+
+/* ---------- flagship trio (black & gold) ---------- */
+.flagship { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.3rem; }
+.flagcard {
+  position: relative; overflow: hidden;
+  background: linear-gradient(165deg, #23201a 0%, #14120e 62%, #1c1811 100%);
+  border: 1px solid #3a3222; border-radius: var(--radius);
+  padding: 1.9rem 1.7rem 1.6rem; color: #e9e1cd;
+  box-shadow: 0 18px 40px -18px rgba(20,18,14,.55);
+  display: flex; flex-direction: column; gap: .85rem;
+  transition: transform .25s, box-shadow .25s, border-color .25s;
+}
+.flagcard::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold-soft), #e8cf8f, var(--gold-soft), transparent);
+}
+.flagcard::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(420px 200px at 85% -10%, rgba(200,167,90,.20), transparent 65%);
+}
+.flagcard:hover { transform: translateY(-4px); border-color: #5c4c28; box-shadow: 0 26px 50px -18px rgba(20,18,14,.65); }
+.flagcard__kind {
+  margin: 0; font-size: .74rem; font-weight: 600; letter-spacing: .18em;
+  text-transform: uppercase; color: var(--gold-soft);
+}
+.flagcard__name { font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; margin: 0; letter-spacing: -.01em; }
+.flagcard__name a { color: #fdf6e0; text-decoration: none; }
+.flagcard__name a:hover { color: #e8cf8f; }
+.flagcard__summary { margin: 0; color: #c9bfa5; flex: 1; }
+.flagcard__tests { margin: 0; display: flex; align-items: baseline; gap: .7rem; }
+.flagcard__tests strong {
+  font-family: var(--font-display); font-size: 2.6rem; font-weight: 600; line-height: 1;
+  color: #e8cf8f; font-variant-numeric: tabular-nums;
+}
+.flagcard__tests span { color: #a99c7c; font-size: .88rem; }
+.flagcard__cta { font-weight: 600; font-size: .92rem; color: var(--gold-soft); text-decoration: none; position: relative; z-index: 1; }
+.flagcard__cta:hover { color: #e8cf8f; text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- live activity board ---------- */
+.liveboard {
+  background: var(--card); border: 1px solid var(--line-soft); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 1.5rem 1.6rem 1.1rem; margin-bottom: 1.3rem;
+}
+.liveboard__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.2rem; margin-bottom: .6rem; }
+.liveboard__title {
+  margin: 0; font-family: var(--font-display); font-size: 1.25rem; font-weight: 600;
+  color: var(--ink-strong); display: flex; align-items: center; gap: .6rem;
+}
+.liveboard__dot {
+  width: 10px; height: 10px; border-radius: 50%; background: var(--gold); flex: none;
+  box-shadow: 0 0 0 0 rgba(169,127,47,.5); animation: live-pulse 2.2s ease-out infinite;
+}
+@keyframes live-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(169,127,47,.5); }
+  70% { box-shadow: 0 0 0 9px rgba(169,127,47,0); }
+  100% { box-shadow: 0 0 0 0 rgba(169,127,47,0); }
+}
+.liveboard__note { margin: 0; color: var(--muted); font-size: .88rem; }
+.liveboard__list { list-style: none; margin: 0; padding: 0; }
+.liveboard__row {
+  display: grid; grid-template-columns: 104px minmax(0, 1fr) auto; gap: 1rem;
+  align-items: baseline; padding: .8rem .2rem; border-top: 1px solid var(--line-soft);
+}
+.liveboard__badge {
+  font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  text-align: center; padding: .24rem .5rem; border-radius: 999px; white-space: nowrap;
+  background: #faf1da; color: #7c5f16; border: 1px solid #e3d3a8;
+}
+.liveboard__badge--pr { background: #23201a; color: #e8cf8f; border-color: #3a3222; }
+.liveboard__main { min-width: 0; }
+.liveboard__title { color: var(--ink-strong); font-weight: 550; text-decoration: none; overflow-wrap: anywhere; }
+.liveboard__title:hover { color: var(--gold); }
+.liveboard__repo { margin: .1rem 0 0; color: var(--faint); font-family: var(--font-mono); font-size: .8rem; }
+.liveboard__when { color: var(--muted); font-size: .86rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+@media (max-width: 900px) { .flagship { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .hero__emblem { width: 200px; opacity: .10; }
+  .flagcard { padding: 1.4rem 1.2rem 1.2rem; }
+  .liveboard { padding: 1.15rem .95rem .9rem; }
+  .liveboard__row { grid-template-columns: 1fr auto; gap: .3rem .8rem; }
+  .liveboard__badge { grid-column: 1; justify-self: start; }
+  .liveboard__main { grid-column: 1 / -1; }
+  .liveboard__when { grid-column: 2; grid-row: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .topbar__mark img, .topbar__ring, .hero__emblem, .liveboard__dot { animation: none; }
+}

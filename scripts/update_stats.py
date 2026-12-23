@@ -231,6 +231,69 @@ def fetch_merged_prs(token):
     return prs
 
 
+def _api_get(url, token):
+    req = urllib.request.Request(url, headers={
+        'Accept': 'application/vnd.github+json',
+        'Authorization': f'Bearer {token}',
+        'User-Agent': 'profile-site-stats'})
+    with urllib.request.urlopen(req) as r:
+        return json.load(r)
+
+
+def fetch_recent_activity(token, private_names):
+    """Latest commits + pull requests for the live activity board.
+    Public record only: anything in a private repository is dropped,
+    so commit messages from private work never reach the page."""
+    items = []
+    try:
+        q = 'author:' + OWNER
+        data = _api_get('https://api.github.com/search/commits?q=' + q +
+                        '&sort=author-date&order=desc&per_page=20', token)
+        for it in data.get('items', []):
+            repo = (it.get('repository') or {}).get('full_name') or ''
+            if repo.split('/')[-1] in private_names:
+                continue
+            msg = ((it.get('commit') or {}).get('message') or '').splitlines()
+            items.append({
+                'type': 'commit',
+                'title': msg[0].strip() if msg else '(no message)',
+                'repo': repo,
+                'url': it.get('html_url'),
+                'date': ((it.get('commit') or {}).get('author') or {}).get('date'),
+            })
+    except Exception:
+        pass
+    try:
+        q = 'type:pr+author:' + OWNER
+        data = _api_get('https://api.github.com/search/issues?q=' + q +
+                        '&sort=updated&order=desc&per_page=20', token)
+        for it in data.get('items', []):
+            repo = (it.get('repository_url') or '').rsplit('/repos/', 1)[-1]
+            if repo.split('/')[-1] in private_names:
+                continue
+            merged = bool((it.get('pull_request') or {}).get('merged_at'))
+            items.append({
+                'type': 'pr',
+                'title': it.get('title') or '',
+                'repo': repo,
+                'url': it.get('html_url'),
+                'date': it.get('updated_at'),
+                'state': 'merged' if merged else it.get('state'),
+                'number': it.get('number'),
+            })
+    except Exception:
+        pass
+    # dedupe amended/rebased duplicates (same repo + title + day), newest first
+    seen, out = set(), []
+    for it in sorted(items, key=lambda x: x.get('date') or '', reverse=True):
+        key = (it['type'], it['repo'], it['title'], (it.get('date') or '')[:10])
+        if key in seen or not it.get('date'):
+            continue
+        seen.add(key)
+        out.append(it)
+    return out[:12]
+
+
 def fetch_repos_api(token):
     repos, page = [], 1
     while True:
@@ -393,6 +456,13 @@ def main():
             stats['totals']['mergedPRs'] = len(prs)
         except Exception:
             pass  # the page keeps its static open-source list as fallback
+        try:
+            private_names = {r['name'] for r in repos if r.get('private')}
+            recent = fetch_recent_activity(token, private_names)
+            if recent:
+                stats['recentActivity'] = recent
+        except Exception:
+            pass  # the live board hides itself without data
 
     out = os.path.abspath(args.out)
     os.makedirs(os.path.dirname(out), exist_ok=True)

@@ -31,10 +31,11 @@
 
 <header class="topbar">
   <a class="topbar__brand" href="#top" aria-label="Eslam Ashraf Antar — home">
-    <span class="topbar__mark"><img src="assets/logo.png" alt="" width="512" height="512"></span>
+    <span class="topbar__mark"><span class="topbar__ring" aria-hidden="true"></span><img src="assets/logo.png" alt="" width="512" height="512"></span>
     <span class="topbar__name">Eslam Ashraf Antar</span>
   </a>
   <nav class="topbar__nav" aria-label="Sections">
+    <a href="#flagship">Flagship</a>
     <a href="#work">Work</a>
     <a href="#index">Index</a>
     <a href="#code">Code</a>
@@ -47,12 +48,13 @@
     <span>Menu</span>
   </button>
   <nav class="topbar__menu" id="topbar-menu" aria-label="Sections" hidden>
-    <a href="#work"><span class="topbar__menu-no">01</span>Work</a>
-    <a href="#index"><span class="topbar__menu-no">02</span>Index</a>
-    <a href="#code"><span class="topbar__menu-no">03</span>Code</a>
-    <a href="#activity"><span class="topbar__menu-no">04</span>Activity</a>
-    <a href="#open-source"><span class="topbar__menu-no">05</span>Open source</a>
-    <a href="#cv"><span class="topbar__menu-no">06</span>CV</a>
+    <a href="#flagship"><span class="topbar__menu-no">01</span>Flagship</a>
+    <a href="#work"><span class="topbar__menu-no">02</span>Work</a>
+    <a href="#index"><span class="topbar__menu-no">03</span>Index</a>
+    <a href="#code"><span class="topbar__menu-no">04</span>Code</a>
+    <a href="#activity"><span class="topbar__menu-no">05</span>Activity</a>
+    <a href="#open-source"><span class="topbar__menu-no">06</span>Open source</a>
+    <a href="#cv"><span class="topbar__menu-no">07</span>CV</a>
   </nav>
 </header>
 
@@ -60,6 +62,7 @@
 
   <!-- ============================ HERO ============================ -->
   <section class="hero">
+    <img class="hero__emblem" src="assets/logo.png" alt="" aria-hidden="true" width="512" height="512">
     <p class="kicker"><span class="kicker__rule"></span>Cairo, Egypt · Backend Developer</p>
     <h1 class="hero__name">Eslam Ashraf<br><em>Antar</em></h1>
     <p class="hero__role">Backend Developer&nbsp; <span class="hero__role-sep">|</span>&nbsp; C# / .NET</p>
@@ -122,13 +125,45 @@
       and refreshed automatically. <span id="updated-stamp"></span></p>
   </section>
 
-  <!-- ======================== FEATURED WORK ======================== -->
-  <section class="section" id="work">
+  <!-- ========================== FLAGSHIP =========================== -->
+  <section class="section" id="flagship">
     <header class="section__head">
       <p class="section__no">01</p>
       <div>
+        <h2 class="section__title">Flagship systems</h2>
+        <p class="section__sub">Three systems written from scratch in C# — each one test-covered,
+          each one built to keep working when things fail.</p>
+      </div>
+    </header>
+    <div class="flagship" id="flagship-cards"><!-- rendered from data/stats.json; static fallback below -->
+      <article class="flagcard reveal">
+        <p class="flagcard__kind">Durable execution</p>
+        <h3 class="flagcard__name"><a href="https://github.com/SENESO/durable-execution-dotnet" target="_blank" rel="noopener">durable-execution-dotnet</a></h3>
+        <p class="flagcard__summary">Write long-running processes as ordinary C#; the engine owns continuity across crashes — sealed history log, deterministic replay, stable idempotency keys.</p>
+        <p class="flagcard__tests"><strong>524</strong><span>tests passing · Apache-2.0</span></p>
+      </article>
+      <article class="flagcard reveal">
+        <p class="flagcard__kind">Redis-compatible server</p>
+        <h3 class="flagcard__name"><a href="https://github.com/SENESO/redis-csharp" target="_blank" rel="noopener">redis-csharp</a></h3>
+        <p class="flagcard__summary">RESP2 protocol, strings/lists/sets/hashes/sorted sets, MULTI/EXEC transactions, pub/sub, snapshot + AOF persistence with crash recovery.</p>
+        <p class="flagcard__tests"><strong>219</strong><span>tests passing · MIT</span></p>
+      </article>
+      <article class="flagcard reveal">
+        <p class="flagcard__kind">Storage engine</p>
+        <h3 class="flagcard__name"><a href="https://github.com/SENESO/lsm-storage-engine" target="_blank" rel="noopener">lsm-storage-engine</a></h3>
+        <p class="flagcard__summary">LSM-tree storage engine in C# — WAL with CRC recovery, SSTables with bloom filters, full-merge compaction, crash-simulation tested.</p>
+        <p class="flagcard__tests"><strong>117</strong><span>tests passing · MIT</span></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ======================== FEATURED WORK ======================== -->
+  <section class="section" id="work">
+    <header class="section__head">
+      <p class="section__no">02</p>
+      <div>
         <h2 class="section__title">Selected work</h2>
-        <p class="section__sub">Four systems built from first principles, plus the platform I operate daily.</p>
+        <p class="section__sub">A Memcached-compatible server, plus the platform I operate daily.</p>
       </div>
     </header>
     <div class="featured" id="featured"><!-- rendered from data/stats.json --></div>
@@ -137,7 +172,7 @@
   <!-- ========================= PROJECT INDEX ======================= -->
   <section class="section" id="index">
     <header class="section__head">
-      <p class="section__no">02</p>
+      <p class="section__no">03</p>
       <div>
         <h2 class="section__title">Project index</h2>
         <p class="section__sub">Everything else on the account — libraries, private projects and coursework.
@@ -150,7 +185,7 @@
   <!-- ============================ CODE ============================= -->
   <section class="section" id="code">
     <header class="section__head">
-      <p class="section__no">03</p>
+      <p class="section__no">04</p>
       <div>
         <h2 class="section__title">Code, by language</h2>
         <p class="section__sub">Non-blank lines in source files across all repositories —
@@ -163,13 +198,21 @@
   <!-- ========================== ACTIVITY =========================== -->
   <section class="section" id="activity">
     <header class="section__head">
-      <p class="section__no">04</p>
+      <p class="section__no">05</p>
       <div>
         <h2 class="section__title">Activity</h2>
         <p class="section__sub">Contributions across all repositories — public and private —
           counted day by day from the commit history, the way GitHub shows it.</p>
       </div>
     </header>
+
+    <div class="liveboard" id="liveboard">
+      <div class="liveboard__head">
+        <p class="liveboard__title"><span class="liveboard__dot" aria-hidden="true"></span>Latest activity</p>
+        <p class="liveboard__note">Recent commits and pull requests, refreshed every six hours from GitHub.</p>
+      </div>
+      <ol class="liveboard__list" id="liveboard-list"><!-- rendered from data/stats.json --></ol>
+    </div>
 
     <div class="board" id="board">
       <div class="board__head">
@@ -197,7 +240,7 @@
   <!-- ========================= OPEN SOURCE ========================= -->
   <section class="section" id="open-source">
     <header class="section__head">
-      <p class="section__no">05</p>
+      <p class="section__no">06</p>
       <div>
         <h2 class="section__title">Open source</h2>
         <p class="section__sub">Five pull requests merged into projects I use and respect.</p>
@@ -250,7 +293,7 @@
   <!-- ============================= CV ============================== -->
   <section class="section" id="cv">
     <header class="section__head">
-      <p class="section__no">06</p>
+      <p class="section__no">07</p>
       <div>
         <h2 class="section__title">Curriculum vitae</h2>
         <p class="section__sub">The short version of the story above, on one page.</p>

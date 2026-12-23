@@ -12,8 +12,14 @@
     'Batch': '#8a8f3a', 'Java': '#b07219', 'Go': '#00add8', 'Rust': '#dea584',
     'Swift': '#f05138', 'Ruby': '#701516'
   };
-  var FEATURED_ORDER = ['durable-execution-dotnet', 'redis-csharp',
-    'lsm-storage-engine', 'memcached-csharp', 'eso-agent'];
+  var FLAGSHIP_ORDER = ['durable-execution-dotnet', 'redis-csharp',
+    'lsm-storage-engine'];
+  var FLAGSHIP_KIND = {
+    'durable-execution-dotnet': 'Durable execution',
+    'redis-csharp': 'Redis-compatible server',
+    'lsm-storage-engine': 'Storage engine'
+  };
+  var FEATURED_ORDER = ['memcached-csharp', 'eso-agent'];
   var DISPLAY_NAME = { 'eso-agent': 'EsoAgent' };
   var SUBSITE = { 'eso-agent': 'https://seneso.github.io/eso-agent/' };
 
@@ -74,6 +80,54 @@
       langMix(p) +
       '<div class="fcard__meta">' + chips.join('') + '</div>' + cta +
       '</article>';
+  }
+
+  function flagshipCard(p) {
+    return '<article class="flagcard reveal">' +
+      '<p class="flagcard__kind">' + esc(FLAGSHIP_KIND[p.name] || 'Flagship') + '</p>' +
+      '<h3 class="flagcard__name"><a href="' + p.url + '" target="_blank" rel="noopener">' +
+        esc(p.name) + '</a></h3>' +
+      '<p class="flagcard__summary">' + esc(p.summary) + '</p>' +
+      (p.tests ? '<p class="flagcard__tests"><strong>' + fmt(p.tests) + '</strong>' +
+        '<span>tests passing' + (p.license ? ' · ' + esc(p.license) : '') +
+        (p.codeLines != null ? ' · ' + fmt(p.codeLines) + ' lines' : '') + '</span></p>' : '') +
+      '<a class="flagcard__cta" href="' + p.url + '" target="_blank" rel="noopener">View on GitHub \u2192</a>' +
+      '</article>';
+  }
+
+  function relTime(iso) {
+    var then = new Date(iso).getTime();
+    if (!then) return '';
+    var mins = Math.max(1, Math.round((Date.now() - then) / 60000));
+    if (mins < 60) return mins + 'm ago';
+    var hrs = Math.round(mins / 60);
+    if (hrs < 48) return hrs + 'h ago';
+    var days = Math.round(hrs / 24);
+    if (days < 60) return days + 'd ago';
+    return new Date(iso).toLocaleDateString('en-GB',
+      { day: 'numeric', month: 'short', year: 'numeric' });
+  }
+
+  function renderLive(stats) {
+    var list = document.getElementById('liveboard-list');
+    var wrap = document.getElementById('liveboard');
+    if (!list || !wrap) return;
+    var items = stats.recentActivity || [];
+    if (!items.length) { wrap.style.display = 'none'; return; }
+    list.innerHTML = items.map(function (it) {
+      var badge = it.type === 'pr'
+        ? '<span class="liveboard__badge liveboard__badge--pr">PR' +
+            (it.state ? ' · ' + esc(it.state) : '') + '</span>'
+        : '<span class="liveboard__badge">Commit</span>';
+      return '<li class="liveboard__row reveal">' + badge +
+        '<div class="liveboard__main">' +
+          '<a class="liveboard__title" href="' + esc(it.url) +
+            '" target="_blank" rel="noopener">' + esc(it.title) + '</a>' +
+          '<p class="liveboard__repo">' + esc(it.repo) + '</p>' +
+        '</div>' +
+        '<time class="liveboard__when" datetime="' + esc(it.date) + '">' +
+          esc(relTime(it.date)) + '</time></li>';
+    }).join('');
   }
 
   function rowFor(p) {
@@ -254,6 +308,11 @@
     var byName = {};
     stats.projects.forEach(function (p) { byName[p.name] = p; });
 
+    /* flagship trio */
+    var flag = FLAGSHIP_ORDER.map(function (n) { return byName[n]; }).filter(Boolean);
+    var flagEl = document.getElementById('flagship-cards');
+    if (flagEl && flag.length) flagEl.innerHTML = flag.map(flagshipCard).join('');
+
     /* featured */
     var featured = FEATURED_ORDER.map(function (n) { return byName[n]; }).filter(Boolean);
     document.getElementById('featured').innerHTML =
@@ -261,7 +320,7 @@
 
     /* index groups */
     var rest = stats.projects.filter(function (p) {
-      return FEATURED_ORDER.indexOf(p.name) === -1;
+      return FEATURED_ORDER.indexOf(p.name) === -1 && FLAGSHIP_ORDER.indexOf(p.name) === -1;
     });
     var sdks = rest.filter(function (p) {
       return /\.Net$/.test(p.name) ||
@@ -325,6 +384,7 @@
       renderMonthly(stats);
     }
 
+    renderLive(stats);
     initReveal();
     animateCounters();
   }

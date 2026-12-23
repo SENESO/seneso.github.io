@@ -2706,5 +2706,101 @@
    "url": "https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4209",
    "note": "shipped in v10.3.1"
   }
+ ],
+ "recentActivity": [
+  {
+   "type": "commit",
+   "title": "fix: CV degree wording (Management Information Systems)",
+   "repo": "SENESO/seneso.github.io",
+   "url": "https://github.com/SENESO/seneso.github.io/commit/fc1bbbe27bfdb0071ca11277636e58f3f655fe0d",
+   "date": "2026-12-23T12:34:29.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "fix: exclude forks from code totals, fork badges, social meta, refresh copy",
+   "repo": "SENESO/seneso.github.io",
+   "url": "https://github.com/SENESO/seneso.github.io/commit/88c6fc2b5c5b662167e9505bc100a5211098b23e",
+   "date": "2026-12-23T12:33:25.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "Update README.md",
+   "repo": "SENESO/Zient",
+   "url": "https://github.com/SENESO/Zient/commit/1543509edf15c039b6fa73f05bc71e21aae04325",
+   "date": "2026-12-23T09:41:22.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "Add Trainer, Member, Plan and Membership modules",
+   "repo": "SENESO/G-NET-91-MVC04",
+   "url": "https://github.com/SENESO/G-NET-91-MVC04/commit/e39da362986e2c7be64debf16437a8f71154afc2",
+   "date": "2026-12-20T17:20:46.000Z"
+  },
+  {
+   "type": "pr",
+   "title": "Admit a MemoryCache entry that fits instead of rejecting it when the size update race is lost",
+   "repo": "dotnet/runtime",
+   "url": "https://github.com/dotnet/runtime/pull/139422",
+   "date": "2026-12-19T04:38:02Z",
+   "state": "open",
+   "number": 139422
+  },
+  {
+   "type": "pr",
+   "title": "Dispose the change token registration outside the lock in DataSourceDependentCache",
+   "repo": "dotnet/aspnetcore",
+   "url": "https://github.com/dotnet/aspnetcore/pull/71106",
+   "date": "2026-12-18T23:56:31Z",
+   "state": "open",
+   "number": 71106
+  },
+  {
+   "type": "pr",
+   "title": "Add contended MemoryCache benchmarks with a size limit",
+   "repo": "dotnet/performance",
+   "url": "https://github.com/dotnet/performance/pull/5374",
+   "date": "2026-12-17T08:08:07Z",
+   "state": "open",
+   "number": 5374
+  },
+  {
+   "type": "commit",
+   "title": "MVC Session 03 demo",
+   "repo": "SENESO/G-NET-91-MVC03",
+   "url": "https://github.com/SENESO/G-NET-91-MVC03/commit/59b0caf3e233b5ae98759d25d20546dd1ebbd017",
+   "date": "2026-12-16T12:37:26.000Z"
+  },
+  {
+   "type": "pr",
+   "title": "Remove the retry cap from the MemoryCache size admission check",
+   "repo": "dotnet/runtime",
+   "url": "https://github.com/dotnet/runtime/pull/139181",
+   "date": "2026-12-16T10:57:31Z",
+   "state": "closed",
+   "number": 139181
+  },
+  {
+   "type": "pr",
+   "title": "Dispose endpoint rate limiter on application shutdown",
+   "repo": "dotnet/aspnetcore",
+   "url": "https://github.com/dotnet/aspnetcore/pull/69914",
+   "date": "2026-12-15T07:30:57Z",
+   "state": "open",
+   "number": 69914
+  },
+  {
+   "type": "commit",
+   "title": "Implement a WebSocket server without a WebSocket library",
+   "repo": "SENESO/websocket-server-csharp",
+   "url": "https://github.com/SENESO/websocket-server-csharp/commit/361b7edd6e1b838862e1c80b9237b2f73aae9345",
+   "date": "2026-12-12T11:34:04.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "Solve day 12",
+   "repo": "SENESO/advent-of-code-2026",
+   "url": "https://github.com/SENESO/advent-of-code-2026/commit/b20fe23269adca47895b075cb381031dbd305ffa",
+   "date": "2026-12-12T07:43:54.000+02:00"
+  }
  ]
 }
