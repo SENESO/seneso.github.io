@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-28T06:34:52Z",
+ "generatedAt": "2026-12-28T22:31:08Z",
  "owner": "SENESO",
  "totals": {
-  "repositories": 85,
-  "public": 78,
+  "repositories": 86,
+  "public": 79,
   "private": 7,
-  "codeLines": 1258282,
-  "commits": 3200,
+  "codeLines": 1258831,
+  "commits": 3210,
   "languages": 19,
   "mergedPRs": 5
  },
  "languages": [
   {
    "name": "C#",
-   "lines": 759692,
+   "lines": 759716,
    "pct": 60.4
   },
   {
@@ -38,7 +38,7 @@
   },
   {
    "name": "Python",
-   "lines": 49317,
+   "lines": 49480,
    "pct": 3.9
   },
   {
@@ -58,7 +58,7 @@
   },
   {
    "name": "HTML",
-   "lines": 6309,
+   "lines": 6434,
    "pct": 0.5
   },
   {
@@ -68,8 +68,8 @@
   },
   {
    "name": "Shell",
-   "lines": 2944,
-   "pct": 0.2
+   "lines": 3181,
+   "pct": 0.3
   },
   {
    "name": "Razor",
@@ -143,7 +143,7 @@
    },
    {
     "month": "2026-12",
-    "commits": 307
+    "commits": 317
    }
   ],
   "dailyCommits": [
@@ -474,13 +474,17 @@
    {
     "date": "2026-12-23",
     "commits": 7
+   },
+   {
+    "date": "2026-12-28",
+    "commits": 10
    }
   ],
-  "totalCommits": 3200,
+  "totalCommits": 3210,
   "firstMonth": "2025-03",
   "lastMonth": "2026-12",
   "firstDay": "2025-03-17",
-  "lastDay": "2026-12-23"
+  "lastDay": "2026-12-28"
  },
  "projects": [
   {
@@ -586,6 +590,25 @@
    "updatedAt": "2026-12-06T05:32:50Z",
    "group": "library",
    "fork": false
+  },
+  {
+   "name": "awesome-dotnet",
+   "url": "https://github.com/SENESO/awesome-dotnet",
+   "visibility": "Public",
+   "summary": "A collection of awesome .NET libraries, tools, frameworks and software",
+   "primaryLanguage": null,
+   "topLanguages": [],
+   "codeLines": 0,
+   "treeLines": 1099,
+   "locSource": "github-clone",
+   "license": "See LICENSE",
+   "tests": null,
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-28T18:45:50Z",
+   "updatedAt": "2026-12-28T18:45:51Z",
+   "group": "library",
+   "fork": true
   },
   {
    "name": "Bosta.Net",
@@ -807,7 +830,7 @@
    "name": "durable-execution-dotnet",
    "url": "https://github.com/SENESO/durable-execution-dotnet",
    "visibility": "Public",
-   "summary": "Durable execution platform native to .NET — write long-running processes as ordinary C#, the engine owns continuity across crashes. Sealed history log, deterministic replay, stable idempotency keys.",
+   "summary": "Durable execution for .NET: sealed history log, deterministic replay, at-least-once activities with stable idempotency keys.",
    "primaryLanguage": "C#",
    "topLanguages": [
     {
@@ -827,7 +850,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-11-07T14:55:49Z",
-   "updatedAt": "2026-12-06T05:32:36Z",
+   "updatedAt": "2026-12-28T20:07:17Z",
    "group": "featured",
    "fork": false
   },
@@ -1831,7 +1854,7 @@
    "name": "lsm-storage-engine",
    "url": "https://github.com/SENESO/lsm-storage-engine",
    "visibility": "Public",
-   "summary": "LSM-tree storage engine in C# — WAL with CRC recovery, SSTables with bloom filters, full-merge compaction, crash-simulation tested",
+   "summary": "LSM-tree storage engine in C#: CRC-32 WAL, SSTables with bloom filters, tiered or leveled compaction, crash-simulation tests.",
    "primaryLanguage": "C#",
    "topLanguages": [
     {
@@ -1847,7 +1870,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-11-07T14:53:35Z",
-   "updatedAt": "2026-12-06T05:32:37Z",
+   "updatedAt": "2026-12-28T20:07:16Z",
    "group": "featured",
    "fork": false
   },
@@ -1970,7 +1993,7 @@
    "name": "memcached-csharp",
    "url": "https://github.com/SENESO/memcached-csharp",
    "visibility": "Public",
-   "summary": "A complete Memcached-compatible server in C# (.NET 8): full text protocol, thread-safe LRU-bounded expiring store, System.IO.Pipelines sessions, 64 tests.",
+   "summary": "Memcached-compatible server in C#: text protocol over System.IO.Pipelines, LRU-bounded expiring store.",
    "primaryLanguage": "C#",
    "topLanguages": [
     {
@@ -1986,7 +2009,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-11-07T12:37:06Z",
-   "updatedAt": "2026-12-06T05:32:38Z",
+   "updatedAt": "2026-12-28T20:07:17Z",
    "group": "featured",
    "fork": false
   },
@@ -1994,7 +2017,7 @@
    "name": "message-queue-csharp",
    "url": "https://github.com/SENESO/message-queue-csharp",
    "visibility": "Public",
-   "summary": "A log-based message queue built from scratch in C# (.NET 8) - segmented append-only log, partitions, consumer groups, binary TCP protocol. Build-your-own-Kafka.",
+   "summary": "Kafka-style message queue in C#: partitioned segmented log, consumer groups with committed offsets, binary TCP protocol.",
    "primaryLanguage": "C#",
    "topLanguages": [
     {
@@ -2010,7 +2033,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-11-24T23:01:47Z",
-   "updatedAt": "2026-12-06T05:32:29Z",
+   "updatedAt": "2026-12-28T20:07:16Z",
    "group": "library",
    "fork": false
   },
@@ -2146,7 +2169,7 @@
    "name": "Paymob.Net",
    "url": "https://github.com/SENESO/Paymob.Net",
    "visibility": "Public",
-   "summary": "The missing .NET SDK for Paymob — Egypt's leading payment gateway. Auth, orders, payment keys, iframe checkout, HMAC webhook validation.",
+   "summary": "The .NET SDK for Paymob: checkout, HMAC callbacks, refund, void, capture.",
    "primaryLanguage": "C#",
    "topLanguages": [
     {
@@ -2162,7 +2185,7 @@
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-10-08T12:22:50Z",
-   "updatedAt": "2026-10-13T22:50:29Z",
+   "updatedAt": "2026-12-28T20:07:18Z",
    "group": "library",
    "fork": false
   },
@@ -2286,12 +2309,12 @@
    "name": "redis-csharp",
    "url": "https://github.com/SENESO/redis-csharp",
    "visibility": "Public",
-   "summary": "A Redis-compatible server in C# — RESP2 protocol, strings/lists/sets/hashes/sorted sets, MULTI/EXEC transactions, pub/sub, snapshot + AOF persistence with crash recovery",
+   "summary": "Redis-compatible server in C#: RESP2/RESP3, five data types, transactions, pub/sub, eviction, AOF and snapshot persistence, replication, ACL and Lua.",
    "primaryLanguage": "C#",
    "topLanguages": [
     {
      "name": "C#",
-     "lines": 13188
+     "lines": 13212
     },
     {
      "name": "Python",
@@ -2302,15 +2325,15 @@
      "lines": 224
     }
    ],
-   "codeLines": 13961,
-   "treeLines": 14658,
+   "codeLines": 13985,
+   "treeLines": 14682,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": 219,
    "stars": 0,
    "forks": 0,
    "createdAt": "2026-11-07T14:57:38Z",
-   "updatedAt": "2026-12-06T05:32:37Z",
+   "updatedAt": "2026-12-28T20:07:15Z",
    "group": "featured",
    "fork": false
   },
@@ -2378,7 +2401,7 @@
    "primaryLanguage": null,
    "topLanguages": [],
    "codeLines": 0,
-   "treeLines": 66,
+   "treeLines": 26,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
@@ -2405,12 +2428,12 @@
      "lines": 759
     },
     {
-     "name": "Python",
-     "lines": 443
+     "name": "HTML",
+     "lines": 501
     }
    ],
-   "codeLines": 2373,
-   "treeLines": 5545,
+   "codeLines": 2498,
+   "treeLines": 5701,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
@@ -2749,16 +2772,16 @@
    "primaryLanguage": "Python",
    "topLanguages": [
     {
-     "name": "Python",
-     "lines": 1025
+     "name": "Shell",
+     "lines": 1255
     },
     {
-     "name": "Shell",
-     "lines": 1018
+     "name": "Python",
+     "lines": 1188
     }
    ],
-   "codeLines": 2043,
-   "treeLines": 6252,
+   "codeLines": 2443,
+   "treeLines": 7088,
    "locSource": "github-clone",
    "license": "See LICENSE",
    "tests": null,
@@ -2815,6 +2838,71 @@
  "recentActivity": [
   {
    "type": "commit",
+   "title": "Harden the test harness against a busy machine",
+   "repo": "SENESO/redis-csharp",
+   "url": "https://github.com/SENESO/redis-csharp/commit/800315a01694286b3421c08d6f644ce8991c8395",
+   "date": "2026-12-28T22:20:21.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "Bump System.Text.Json to 10.0.16 (fixes two high-severity advisories in 10.0.13)",
+   "repo": "SENESO/Paymob.Net",
+   "url": "https://github.com/SENESO/Paymob.Net/commit/bcf24138bba308752d6c48691a7969696eea6d3b",
+   "date": "2026-12-28T21:16:57.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "Bump System.Text.Json to 10.0.16 (fixes two high-severity advisories in 10.0.13)",
+   "repo": "SENESO/EtaInvoice.Net",
+   "url": "https://github.com/SENESO/EtaInvoice.Net/commit/caf039f94437004801c9d0d7c352ec19ebd44d53",
+   "date": "2026-12-28T21:14:18.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "Rewrite the profile README around the systems work and the upstream fixes",
+   "repo": "SENESO/SENESO",
+   "url": "https://github.com/SENESO/SENESO/commit/23eef9bd2a622348e3c84f613e595442add61c39",
+   "date": "2026-12-28T20:59:12.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "feat: add Search Console verification and PNG social preview",
+   "repo": "SENESO/seneso.github.io",
+   "url": "https://github.com/SENESO/seneso.github.io/commit/0250355b4fc81ec754e0e24db9fcaa988041fe2f",
+   "date": "2026-12-28T19:46:02.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "feat: improve SEO metadata, sitemap and social preview",
+   "repo": "SENESO/seneso.github.io",
+   "url": "https://github.com/SENESO/seneso.github.io/commit/f3bfcb2a5966ba33616dae03d009c58edc507384",
+   "date": "2026-12-28T19:41:05.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "feat: link DEV and social identity accounts",
+   "repo": "SENESO/seneso.github.io",
+   "url": "https://github.com/SENESO/seneso.github.io/commit/463efa93c4657c52476c70188d8a8dc81539ab72",
+   "date": "2026-12-28T19:31:17.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "feat: strengthen profile identity metadata",
+   "repo": "SENESO/seneso.github.io",
+   "url": "https://github.com/SENESO/seneso.github.io/commit/267134b40a57d017b86534f40ac49b755e558918",
+   "date": "2026-12-28T19:20:52.000+02:00"
+  },
+  {
+   "type": "pr",
+   "title": "Scheduling/Durable Execution Platform for .NET - https://github.com/SENESO/durable-execution-dotnet",
+   "repo": "quozd/awesome-dotnet",
+   "url": "https://github.com/quozd/awesome-dotnet/pull/1666",
+   "date": "2026-12-28T18:48:11Z",
+   "state": "open",
+   "number": 1666
+  },
+  {
+   "type": "commit",
    "title": "Add Generic Repository, Membership, Attachment Service and Session modules",
    "repo": "SENESO/G-NET-91-MVC05",
    "url": "https://github.com/SENESO/G-NET-91-MVC05/commit/5cfed9479859426b2095a80d8983a315440d005d",
@@ -2835,75 +2923,6 @@
    "repo": "SENESO/seneso.github.io",
    "url": "https://github.com/SENESO/seneso.github.io/commit/37eae14dc52593797048f7eb75878c5f7b8c18ca",
    "date": "2026-12-23T12:44:43.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "feat: flagship trio, live activity board, golden emblem motion",
-   "repo": "SENESO/seneso.github.io",
-   "url": "https://github.com/SENESO/seneso.github.io/commit/4d48453147ab4251f754d7ca424c57b5ea18d87f",
-   "date": "2026-12-23T12:38:53.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "fix: CV degree wording (Management Information Systems)",
-   "repo": "SENESO/seneso.github.io",
-   "url": "https://github.com/SENESO/seneso.github.io/commit/fc1bbbe27bfdb0071ca11277636e58f3f655fe0d",
-   "date": "2026-12-23T12:34:29.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "fix: exclude forks from code totals, fork badges, social meta, refresh copy",
-   "repo": "SENESO/seneso.github.io",
-   "url": "https://github.com/SENESO/seneso.github.io/commit/88c6fc2b5c5b662167e9505bc100a5211098b23e",
-   "date": "2026-12-23T12:33:25.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "Update README.md",
-   "repo": "SENESO/Zient",
-   "url": "https://github.com/SENESO/Zient/commit/1543509edf15c039b6fa73f05bc71e21aae04325",
-   "date": "2026-12-23T09:41:22.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "Add Trainer, Member, Plan and Membership modules",
-   "repo": "SENESO/G-NET-91-MVC04",
-   "url": "https://github.com/SENESO/G-NET-91-MVC04/commit/e39da362986e2c7be64debf16437a8f71154afc2",
-   "date": "2026-12-20T17:20:46.000Z"
-  },
-  {
-   "type": "pr",
-   "title": "Admit a MemoryCache entry that fits instead of rejecting it when the size update race is lost",
-   "repo": "dotnet/runtime",
-   "url": "https://github.com/dotnet/runtime/pull/139422",
-   "date": "2026-12-19T04:38:02Z",
-   "state": "open",
-   "number": 139422
-  },
-  {
-   "type": "pr",
-   "title": "Add contended MemoryCache benchmarks with a size limit",
-   "repo": "dotnet/performance",
-   "url": "https://github.com/dotnet/performance/pull/5374",
-   "date": "2026-12-17T08:08:07Z",
-   "state": "open",
-   "number": 5374
-  },
-  {
-   "type": "commit",
-   "title": "MVC Session 03 demo",
-   "repo": "SENESO/G-NET-91-MVC03",
-   "url": "https://github.com/SENESO/G-NET-91-MVC03/commit/59b0caf3e233b5ae98759d25d20546dd1ebbd017",
-   "date": "2026-12-16T12:37:26.000Z"
-  },
-  {
-   "type": "pr",
-   "title": "Remove the retry cap from the MemoryCache size admission check",
-   "repo": "dotnet/runtime",
-   "url": "https://github.com/dotnet/runtime/pull/139181",
-   "date": "2026-12-16T10:57:31Z",
-   "state": "closed",
-   "number": 139181
   }
  ]
 }
