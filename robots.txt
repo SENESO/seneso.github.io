@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seneso.github.io/sitemap.xml

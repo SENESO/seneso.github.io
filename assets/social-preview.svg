@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Eslam Ashraf Antar — Backend Developer, C# and .NET, Cairo">
+  <rect width="1200" height="630" fill="#0d0d0f"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#c9a227"/>
+  <circle cx="1020" cy="150" r="210" fill="none" stroke="#c9a227" stroke-opacity="0.25" stroke-width="2"/>
+  <circle cx="1020" cy="150" r="140" fill="none" stroke="#c9a227" stroke-opacity="0.4" stroke-width="2"/>
+  <text x="90" y="190" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="6" fill="#c9a227">CAIRO, EGYPT</text>
+  <text x="88" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="92" fill="#f7f1e3">Eslam Ashraf Antar</text>
+  <text x="90" y="370" font-family="Helvetica, Arial, sans-serif" font-size="44" fill="#e8ddc4">Backend Developer · C# / .NET</text>
+  <rect x="90" y="420" width="120" height="4" fill="#c9a227"/>
+  <text x="90" y="490" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#b8b0a0">Durable execution · Redis-compatible servers · Storage engines</text>
+  <text x="90" y="560" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#c9a227">seneso.github.io</text>
+</svg>
