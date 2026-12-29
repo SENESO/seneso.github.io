@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-29T07:09:45Z",
+ "generatedAt": "2026-12-29T19:59:51Z",
  "owner": "SENESO",
  "totals": {
   "repositories": 86,
   "public": 79,
   "private": 7,
-  "codeLines": 1258831,
-  "commits": 3210,
+  "codeLines": 1260364,
+  "commits": 3234,
   "languages": 19,
   "mergedPRs": 5
  },
  "languages": [
   {
    "name": "C#",
-   "lines": 759716,
-   "pct": 60.4
+   "lines": 759704,
+   "pct": 60.3
   },
   {
    "name": "TypeScript",
@@ -38,8 +38,8 @@
   },
   {
    "name": "Python",
-   "lines": 49480,
-   "pct": 3.9
+   "lines": 50298,
+   "pct": 4.0
   },
   {
    "name": "JavaScript",
@@ -68,7 +68,7 @@
   },
   {
    "name": "Shell",
-   "lines": 3181,
+   "lines": 3823,
    "pct": 0.3
   },
   {
@@ -92,13 +92,13 @@
    "pct": 0.1
   },
   {
-   "name": "Batch",
-   "lines": 438,
+   "name": "C",
+   "lines": 520,
    "pct": 0.0
   },
   {
-   "name": "C",
-   "lines": 435,
+   "name": "Batch",
+   "lines": 438,
    "pct": 0.0
   },
   {
@@ -143,7 +143,7 @@
    },
    {
     "month": "2026-12",
-    "commits": 317
+    "commits": 341
    }
   ],
   "dailyCommits": [
@@ -478,13 +478,17 @@
    {
     "date": "2026-12-28",
     "commits": 10
+   },
+   {
+    "date": "2026-12-29",
+    "commits": 24
    }
   ],
-  "totalCommits": 3210,
+  "totalCommits": 3234,
   "firstMonth": "2025-03",
   "lastMonth": "2026-12",
   "firstDay": "2025-03-17",
-  "lastDay": "2026-12-28"
+  "lastDay": "2026-12-29"
  },
  "projects": [
   {
@@ -703,7 +707,7 @@
     }
    ],
    "codeLines": 407,
-   "treeLines": 576,
+   "treeLines": 578,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": null,
@@ -835,15 +839,15 @@
    "topLanguages": [
     {
      "name": "C#",
-     "lines": 10606
+     "lines": 10624
     },
     {
      "name": "Shell",
      "lines": 57
     }
    ],
-   "codeLines": 10663,
-   "treeLines": 11703,
+   "codeLines": 10681,
+   "treeLines": 11733,
    "locSource": "github-clone",
    "license": "Apache-2.0",
    "tests": 524,
@@ -971,7 +975,7 @@
     }
    ],
    "codeLines": 525,
-   "treeLines": 681,
+   "treeLines": 683,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": null,
@@ -991,11 +995,11 @@
    "topLanguages": [
     {
      "name": "C#",
-     "lines": 1514
+     "lines": 1503
     }
    ],
-   "codeLines": 1514,
-   "treeLines": 1859,
+   "codeLines": 1503,
+   "treeLines": 1848,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": null,
@@ -1715,11 +1719,11 @@
    "topLanguages": [
     {
      "name": "C#",
-     "lines": 1450
+     "lines": 1445
     }
    ],
-   "codeLines": 1450,
-   "treeLines": 1715,
+   "codeLines": 1445,
+   "treeLines": 1710,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": null,
@@ -1863,7 +1867,7 @@
     }
    ],
    "codeLines": 6319,
-   "treeLines": 7057,
+   "treeLines": 7059,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": 117,
@@ -2002,7 +2006,7 @@
     }
    ],
    "codeLines": 2153,
-   "treeLines": 2717,
+   "treeLines": 2719,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": 66,
@@ -2026,7 +2030,7 @@
     }
    ],
    "codeLines": 1555,
-   "treeLines": 1807,
+   "treeLines": 1809,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": null,
@@ -2178,7 +2182,7 @@
     }
    ],
    "codeLines": 1344,
-   "treeLines": 8625,
+   "treeLines": 9446,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": null,
@@ -2294,7 +2298,7 @@
     }
    ],
    "codeLines": 495,
-   "treeLines": 677,
+   "treeLines": 679,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": null,
@@ -2326,7 +2330,7 @@
     }
    ],
    "codeLines": 13985,
-   "treeLines": 14682,
+   "treeLines": 14684,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": 219,
@@ -2697,11 +2701,11 @@
    "topLanguages": [
     {
      "name": "C#",
-     "lines": 1752
+     "lines": 1747
     }
    ],
-   "codeLines": 1752,
-   "treeLines": 7318,
+   "codeLines": 1747,
+   "treeLines": 9574,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": null,
@@ -2749,11 +2753,11 @@
    "topLanguages": [
     {
      "name": "C#",
-     "lines": 1973
+     "lines": 1964
     }
    ],
-   "codeLines": 1973,
-   "treeLines": 2340,
+   "codeLines": 1964,
+   "treeLines": 2331,
    "locSource": "github-clone",
    "license": "MIT",
    "tests": null,
@@ -2772,16 +2776,20 @@
    "primaryLanguage": "Python",
    "topLanguages": [
     {
-     "name": "Shell",
-     "lines": 1255
+     "name": "Python",
+     "lines": 2006
     },
     {
-     "name": "Python",
-     "lines": 1188
+     "name": "Shell",
+     "lines": 1897
+    },
+    {
+     "name": "C",
+     "lines": 85
     }
    ],
-   "codeLines": 2443,
-   "treeLines": 7088,
+   "codeLines": 3988,
+   "treeLines": 9542,
    "locSource": "github-clone",
    "license": "See LICENSE",
    "tests": null,
@@ -2838,91 +2846,87 @@
  "recentActivity": [
   {
    "type": "commit",
-   "title": "Harden the test harness against a busy machine",
-   "repo": "SENESO/redis-csharp",
-   "url": "https://github.com/SENESO/redis-csharp/commit/800315a01694286b3421c08d6f644ce8991c8395",
-   "date": "2026-12-28T22:20:21.000+02:00"
+   "title": "Add a net10.0 target alongside net8.0",
+   "repo": "SENESO/farq",
+   "url": "https://github.com/SENESO/farq/commit/4a4df83666e5c4ef361ec1d66515d2b78b6b7053",
+   "date": "2026-12-29T18:57:09.000+02:00"
   },
   {
    "type": "commit",
-   "title": "Bump System.Text.Json to 10.0.16 (fixes two high-severity advisories in 10.0.13)",
+   "title": "Add a net10.0 target alongside net8.0",
+   "repo": "SENESO/cron-csharp",
+   "url": "https://github.com/SENESO/cron-csharp/commit/5e9ac20f49b4c2ba332a135fad75adec2fbbe33f",
+   "date": "2026-12-29T18:57:00.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "Ship as 2.0.0, because IntentionRequest.Items changed type",
    "repo": "SENESO/Paymob.Net",
-   "url": "https://github.com/SENESO/Paymob.Net/commit/bcf24138bba308752d6c48691a7969696eea6d3b",
-   "date": "2026-12-28T21:16:57.000+02:00"
+   "url": "https://github.com/SENESO/Paymob.Net/commit/c1a54b64861fe0b73833f519bae50a432e5adc90",
+   "date": "2026-12-29T18:56:34.000+02:00"
   },
   {
    "type": "commit",
-   "title": "Bump System.Text.Json to 10.0.16 (fixes two high-severity advisories in 10.0.13)",
-   "repo": "SENESO/EtaInvoice.Net",
-   "url": "https://github.com/SENESO/EtaInvoice.Net/commit/caf039f94437004801c9d0d7c352ec19ebd44d53",
-   "date": "2026-12-28T21:14:18.000+02:00"
+   "title": "Sign the package with the same author as the rest of the family",
+   "repo": "SENESO/Bosta.Net",
+   "url": "https://github.com/SENESO/Bosta.Net/commit/bd41c22b68aea9579030f58794e1657c30316a1c",
+   "date": "2026-12-29T18:49:55.000+02:00"
   },
   {
    "type": "commit",
-   "title": "Rewrite the profile README around the systems work and the upstream fixes",
-   "repo": "SENESO/SENESO",
-   "url": "https://github.com/SENESO/SENESO/commit/23eef9bd2a622348e3c84f613e595442add61c39",
-   "date": "2026-12-28T20:59:12.000+02:00"
+   "title": "Clear the dependency advisories and the deprecation warnings",
+   "repo": "SENESO/durable-execution-dotnet",
+   "url": "https://github.com/SENESO/durable-execution-dotnet/commit/c98d693c8463de29d060cbd4f4db2f61d99a1a41",
+   "date": "2026-12-29T18:45:44.000+02:00"
   },
   {
    "type": "commit",
-   "title": "feat: add Search Console verification and PNG social preview",
-   "repo": "SENESO/seneso.github.io",
-   "url": "https://github.com/SENESO/seneso.github.io/commit/0250355b4fc81ec754e0e24db9fcaa988041fe2f",
-   "date": "2026-12-28T19:46:02.000+02:00"
+   "title": "Add a net10.0 target and bring the packages current",
+   "repo": "SENESO/redis-csharp",
+   "url": "https://github.com/SENESO/redis-csharp/commit/f17b16a0d9330e8337919a7c52028bbbc8dd0bf5",
+   "date": "2026-12-29T13:50:41.000+02:00"
   },
   {
    "type": "commit",
-   "title": "feat: improve SEO metadata, sitemap and social preview",
-   "repo": "SENESO/seneso.github.io",
-   "url": "https://github.com/SENESO/seneso.github.io/commit/f3bfcb2a5966ba33616dae03d009c58edc507384",
-   "date": "2026-12-28T19:41:05.000+02:00"
+   "title": "Add a net10.0 target alongside net8.0",
+   "repo": "SENESO/memcached-csharp",
+   "url": "https://github.com/SENESO/memcached-csharp/commit/10728e019c5ab816aa6d6ae8f247317624a545fe",
+   "date": "2026-12-29T13:49:01.000+02:00"
   },
   {
    "type": "commit",
-   "title": "feat: link DEV and social identity accounts",
-   "repo": "SENESO/seneso.github.io",
-   "url": "https://github.com/SENESO/seneso.github.io/commit/463efa93c4657c52476c70188d8a8dc81539ab72",
-   "date": "2026-12-28T19:31:17.000+02:00"
+   "title": "Install the .NET 10 SDK in CI",
+   "repo": "SENESO/lsm-storage-engine",
+   "url": "https://github.com/SENESO/lsm-storage-engine/commit/d75f1f620a57357ed59acafdf0d693dd0bb103c7",
+   "date": "2026-12-29T13:48:11.000+02:00"
   },
   {
    "type": "commit",
-   "title": "feat: strengthen profile identity metadata",
-   "repo": "SENESO/seneso.github.io",
-   "url": "https://github.com/SENESO/seneso.github.io/commit/267134b40a57d017b86534f40ac49b755e558918",
-   "date": "2026-12-28T19:20:52.000+02:00"
-  },
-  {
-   "type": "pr",
-   "title": "Scheduling/Durable Execution Platform for .NET - https://github.com/SENESO/durable-execution-dotnet",
-   "repo": "quozd/awesome-dotnet",
-   "url": "https://github.com/quozd/awesome-dotnet/pull/1666",
-   "date": "2026-12-28T18:48:11Z",
-   "state": "open",
-   "number": 1666
+   "title": "Install the .NET 10 SDK in CI",
+   "repo": "SENESO/rate-limiter-csharp",
+   "url": "https://github.com/SENESO/rate-limiter-csharp/commit/e495dfe1a1538a9fe422a0962db68a903ecbaad6",
+   "date": "2026-12-29T13:48:03.000+02:00"
   },
   {
    "type": "commit",
-   "title": "Add Generic Repository, Membership, Attachment Service and Session modules",
-   "repo": "SENESO/G-NET-91-MVC05",
-   "url": "https://github.com/SENESO/G-NET-91-MVC05/commit/5cfed9479859426b2095a80d8983a315440d005d",
-   "date": "2026-12-23T16:16:58.000Z"
-  },
-  {
-   "type": "pr",
-   "title": "Dispose the change token registration outside the lock in DataSourceDependentCache",
-   "repo": "dotnet/aspnetcore",
-   "url": "https://github.com/dotnet/aspnetcore/pull/71106",
-   "date": "2026-12-23T13:58:11Z",
-   "state": "open",
-   "number": 71106
+   "title": "Add a net10.0 target alongside net8.0",
+   "repo": "SENESO/lsm-storage-engine",
+   "url": "https://github.com/SENESO/lsm-storage-engine/commit/d0ed3829173683d50a805b147963bbff736ba37c",
+   "date": "2026-12-29T13:47:30.000+02:00"
   },
   {
    "type": "commit",
-   "title": "feat: project modals, index search/filter/sort, Ctrl+K palette, dark theme, micro-interactions",
-   "repo": "SENESO/seneso.github.io",
-   "url": "https://github.com/SENESO/seneso.github.io/commit/37eae14dc52593797048f7eb75878c5f7b8c18ca",
-   "date": "2026-12-23T12:44:43.000+02:00"
+   "title": "Add a net10.0 target alongside net8.0",
+   "repo": "SENESO/rate-limiter-csharp",
+   "url": "https://github.com/SENESO/rate-limiter-csharp/commit/b92157ca740670d475fa0e7310fd947fd8040b8a",
+   "date": "2026-12-29T13:47:23.000+02:00"
+  },
+  {
+   "type": "commit",
+   "title": "Add a net10.0 target alongside net8.0",
+   "repo": "SENESO/message-queue-csharp",
+   "url": "https://github.com/SENESO/message-queue-csharp/commit/828c75e12ff165bf58d6dc0e8f61227b3c6f466e",
+   "date": "2026-12-29T13:41:48.000+02:00"
   }
  ]
 }
