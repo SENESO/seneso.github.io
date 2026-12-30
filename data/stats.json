@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-30T06:29:04Z",
+ "generatedAt": "2026-12-30T19:34:49Z",
  "owner": "SENESO",
  "totals": {
   "repositories": 86,
   "public": 79,
   "private": 7,
-  "codeLines": 1261061,
+  "codeLines": 1261998,
   "commits": 3234,
   "languages": 19,
   "mergedPRs": 5
@@ -38,7 +38,7 @@
   },
   {
    "name": "Python",
-   "lines": 50627,
+   "lines": 50777,
    "pct": 4.0
   },
   {
@@ -68,8 +68,8 @@
   },
   {
    "name": "Shell",
-   "lines": 4191,
-   "pct": 0.3
+   "lines": 4978,
+   "pct": 0.4
   },
   {
    "name": "Razor",
@@ -2776,20 +2776,20 @@
    "primaryLanguage": "Python",
    "topLanguages": [
     {
-     "name": "Python",
-     "lines": 2335
+     "name": "Shell",
+     "lines": 3052
     },
     {
-     "name": "Shell",
-     "lines": 2265
+     "name": "Python",
+     "lines": 2485
     },
     {
      "name": "C",
      "lines": 85
     }
    ],
-   "codeLines": 4685,
-   "treeLines": 10298,
+   "codeLines": 5622,
+   "treeLines": 11379,
    "locSource": "github-clone",
    "license": "See LICENSE",
    "tests": null,
