@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-31T06:23:38Z",
+ "generatedAt": "2026-12-31T19:52:58Z",
  "owner": "SENESO",
  "totals": {
   "repositories": 87,
   "public": 80,
   "private": 7,
   "codeLines": 1262012,
-  "commits": 3244,
+  "commits": 3243,
   "languages": 19,
   "mergedPRs": 5
  },
@@ -143,7 +143,7 @@
    },
    {
     "month": "2026-12",
-    "commits": 351
+    "commits": 350
    }
   ],
   "dailyCommits": [
@@ -465,7 +465,7 @@
    },
    {
     "date": "2026-12-17",
-    "commits": 10
+    "commits": 9
    },
    {
     "date": "2026-12-20",
@@ -484,15 +484,11 @@
     "commits": 24
    },
    {
-    "date": "2026-12-30",
-    "commits": 1
-   },
-   {
     "date": "2026-12-31",
-    "commits": 9
+    "commits": 10
    }
   ],
-  "totalCommits": 3244,
+  "totalCommits": 3243,
   "firstMonth": "2025-03",
   "lastMonth": "2026-12",
   "firstDay": "2025-03-17",
@@ -2464,7 +2460,7 @@
     }
    ],
    "codeLines": 2498,
-   "treeLines": 5724,
+   "treeLines": 5767,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
@@ -2876,36 +2872,54 @@
    "title": "Admit a MemoryCache entry that fits instead of rejecting it when the size update race is lost",
    "repo": "dotnet/runtime",
    "url": "https://github.com/dotnet/runtime/pull/139422",
-   "date": "2026-12-31T05:24:27Z",
+   "date": "2026-12-31T10:55:26Z",
    "state": "open",
    "number": 139422
-  },
-  {
-   "type": "pr",
-   "title": "Make MailKitSender.CreateMailMessage protected virtual (fixes #388)",
-   "repo": "lukencode/FluentEmail",
-   "url": "https://github.com/lukencode/FluentEmail/pull/392",
-   "date": "2026-12-30T23:27:50Z",
-   "state": "open",
-   "number": 392
   },
   {
    "type": "pr",
    "title": "Migrate FluentEmail.Graph to Microsoft.Graph 5.x (fixes #380)",
    "repo": "lukencode/FluentEmail",
    "url": "https://github.com/lukencode/FluentEmail/pull/394",
-   "date": "2026-12-30T23:27:39Z",
-   "state": "open",
+   "date": "2026-12-31T09:32:10Z",
+   "state": "closed",
    "number": 394
+  },
+  {
+   "type": "pr",
+   "title": "Make MailKitSender.CreateMailMessage protected virtual (fixes #388)",
+   "repo": "lukencode/FluentEmail",
+   "url": "https://github.com/lukencode/FluentEmail/pull/392",
+   "date": "2026-12-31T09:32:09Z",
+   "state": "closed",
+   "number": 392
   },
   {
    "type": "pr",
    "title": "Fix queue dispatch for continuations",
    "repo": "HangfireIO/Hangfire",
    "url": "https://github.com/HangfireIO/Hangfire/pull/2595",
-   "date": "2026-12-30T23:27:26Z",
-   "state": "open",
+   "date": "2026-12-31T09:32:07Z",
+   "state": "closed",
    "number": 2595
+  },
+  {
+   "type": "pr",
+   "title": "Add contended MemoryCache benchmarks with a size limit",
+   "repo": "dotnet/performance",
+   "url": "https://github.com/dotnet/performance/pull/5374",
+   "date": "2026-12-31T09:29:01Z",
+   "state": "open",
+   "number": 5374
+  },
+  {
+   "type": "pr",
+   "title": "Dispose endpoint rate limiter on application shutdown",
+   "repo": "dotnet/aspnetcore",
+   "url": "https://github.com/dotnet/aspnetcore/pull/69914",
+   "date": "2026-12-31T09:25:23Z",
+   "state": "open",
+   "number": 69914
   },
   {
    "type": "pr",
@@ -2918,30 +2932,12 @@
   },
   {
    "type": "pr",
-   "title": "Add contended MemoryCache benchmarks with a size limit",
-   "repo": "dotnet/performance",
-   "url": "https://github.com/dotnet/performance/pull/5374",
-   "date": "2026-12-30T23:26:40Z",
-   "state": "open",
-   "number": 5374
-  },
-  {
-   "type": "pr",
    "title": "Dispose the change token registration outside the lock in DataSourceDependentCache",
    "repo": "dotnet/aspnetcore",
    "url": "https://github.com/dotnet/aspnetcore/pull/71106",
    "date": "2026-12-30T23:26:19Z",
    "state": "open",
    "number": 71106
-  },
-  {
-   "type": "pr",
-   "title": "Dispose endpoint rate limiter on application shutdown",
-   "repo": "dotnet/aspnetcore",
-   "url": "https://github.com/dotnet/aspnetcore/pull/69914",
-   "date": "2026-12-30T23:25:45Z",
-   "state": "open",
-   "number": 69914
   },
   {
    "type": "commit",
