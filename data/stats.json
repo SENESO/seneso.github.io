@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-30T19:34:49Z",
+ "generatedAt": "2026-12-31T06:23:38Z",
  "owner": "SENESO",
  "totals": {
-  "repositories": 86,
-  "public": 79,
+  "repositories": 87,
+  "public": 80,
   "private": 7,
-  "codeLines": 1261998,
-  "commits": 3234,
+  "codeLines": 1262012,
+  "commits": 3244,
   "languages": 19,
   "mergedPRs": 5
  },
@@ -68,7 +68,7 @@
   },
   {
    "name": "Shell",
-   "lines": 4978,
+   "lines": 4992,
    "pct": 0.4
   },
   {
@@ -143,7 +143,7 @@
    },
    {
     "month": "2026-12",
-    "commits": 341
+    "commits": 351
    }
   ],
   "dailyCommits": [
@@ -482,13 +482,21 @@
    {
     "date": "2026-12-29",
     "commits": 24
+   },
+   {
+    "date": "2026-12-30",
+    "commits": 1
+   },
+   {
+    "date": "2026-12-31",
+    "commits": 9
    }
   ],
-  "totalCommits": 3234,
+  "totalCommits": 3244,
   "firstMonth": "2025-03",
   "lastMonth": "2026-12",
   "firstDay": "2025-03-17",
-  "lastDay": "2026-12-29"
+  "lastDay": "2026-12-31"
  },
  "projects": [
   {
@@ -1423,6 +1431,25 @@
    "fork": false
   },
   {
+   "name": "G-NET-91-MVC06",
+   "url": "https://github.com/SENESO/G-NET-91-MVC06",
+   "visibility": "Public",
+   "summary": "",
+   "primaryLanguage": null,
+   "topLanguages": [],
+   "codeLines": 0,
+   "treeLines": 0,
+   "locSource": "github-clone",
+   "license": null,
+   "tests": null,
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2026-12-30T20:29:58Z",
+   "updatedAt": "2026-12-30T20:30:00Z",
+   "group": "course",
+   "fork": false
+  },
+  {
    "name": "G-NET97-ADVC-Assignment-1",
    "url": "https://github.com/SENESO/G-NET97-ADVC-Assignment-1",
    "visibility": "Public",
@@ -2234,19 +2261,19 @@
    "topLanguages": [
     {
      "name": "C#",
-     "lines": 201276
+     "lines": 201331
     },
     {
      "name": "Python",
-     "lines": 18125
+     "lines": 18191
     },
     {
      "name": "Razor",
      "lines": 14209
     }
    ],
-   "codeLines": 246024,
-   "treeLines": 1386110,
+   "codeLines": 246145,
+   "treeLines": 1386343,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
@@ -2777,7 +2804,7 @@
    "topLanguages": [
     {
      "name": "Shell",
-     "lines": 3052
+     "lines": 3066
     },
     {
      "name": "Python",
@@ -2788,8 +2815,8 @@
      "lines": 85
     }
    ],
-   "codeLines": 5622,
-   "treeLines": 11379,
+   "codeLines": 5636,
+   "treeLines": 11393,
    "locSource": "github-clone",
    "license": "See LICENSE",
    "tests": null,
@@ -2845,6 +2872,78 @@
  ],
  "recentActivity": [
   {
+   "type": "pr",
+   "title": "Admit a MemoryCache entry that fits instead of rejecting it when the size update race is lost",
+   "repo": "dotnet/runtime",
+   "url": "https://github.com/dotnet/runtime/pull/139422",
+   "date": "2026-12-31T05:24:27Z",
+   "state": "open",
+   "number": 139422
+  },
+  {
+   "type": "pr",
+   "title": "Make MailKitSender.CreateMailMessage protected virtual (fixes #388)",
+   "repo": "lukencode/FluentEmail",
+   "url": "https://github.com/lukencode/FluentEmail/pull/392",
+   "date": "2026-12-30T23:27:50Z",
+   "state": "open",
+   "number": 392
+  },
+  {
+   "type": "pr",
+   "title": "Migrate FluentEmail.Graph to Microsoft.Graph 5.x (fixes #380)",
+   "repo": "lukencode/FluentEmail",
+   "url": "https://github.com/lukencode/FluentEmail/pull/394",
+   "date": "2026-12-30T23:27:39Z",
+   "state": "open",
+   "number": 394
+  },
+  {
+   "type": "pr",
+   "title": "Fix queue dispatch for continuations",
+   "repo": "HangfireIO/Hangfire",
+   "url": "https://github.com/HangfireIO/Hangfire/pull/2595",
+   "date": "2026-12-30T23:27:26Z",
+   "state": "open",
+   "number": 2595
+  },
+  {
+   "type": "pr",
+   "title": "Apply transaction and timeout to DbBatch, honor batchSize",
+   "repo": "DapperLib/DapperAOT",
+   "url": "https://github.com/DapperLib/DapperAOT/pull/240",
+   "date": "2026-12-30T23:27:03Z",
+   "state": "open",
+   "number": 240
+  },
+  {
+   "type": "pr",
+   "title": "Add contended MemoryCache benchmarks with a size limit",
+   "repo": "dotnet/performance",
+   "url": "https://github.com/dotnet/performance/pull/5374",
+   "date": "2026-12-30T23:26:40Z",
+   "state": "open",
+   "number": 5374
+  },
+  {
+   "type": "pr",
+   "title": "Dispose the change token registration outside the lock in DataSourceDependentCache",
+   "repo": "dotnet/aspnetcore",
+   "url": "https://github.com/dotnet/aspnetcore/pull/71106",
+   "date": "2026-12-30T23:26:19Z",
+   "state": "open",
+   "number": 71106
+  },
+  {
+   "type": "pr",
+   "title": "Dispose endpoint rate limiter on application shutdown",
+   "repo": "dotnet/aspnetcore",
+   "url": "https://github.com/dotnet/aspnetcore/pull/69914",
+   "date": "2026-12-30T23:25:45Z",
+   "state": "open",
+   "number": 69914
+  },
+  {
    "type": "commit",
    "title": "Add a net10.0 target alongside net8.0",
    "repo": "SENESO/farq",
@@ -2871,62 +2970,6 @@
    "repo": "SENESO/Bosta.Net",
    "url": "https://github.com/SENESO/Bosta.Net/commit/bd41c22b68aea9579030f58794e1657c30316a1c",
    "date": "2026-12-29T18:49:55.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "Clear the dependency advisories and the deprecation warnings",
-   "repo": "SENESO/durable-execution-dotnet",
-   "url": "https://github.com/SENESO/durable-execution-dotnet/commit/c98d693c8463de29d060cbd4f4db2f61d99a1a41",
-   "date": "2026-12-29T18:45:44.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "Add a net10.0 target and bring the packages current",
-   "repo": "SENESO/redis-csharp",
-   "url": "https://github.com/SENESO/redis-csharp/commit/f17b16a0d9330e8337919a7c52028bbbc8dd0bf5",
-   "date": "2026-12-29T13:50:41.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "Add a net10.0 target alongside net8.0",
-   "repo": "SENESO/memcached-csharp",
-   "url": "https://github.com/SENESO/memcached-csharp/commit/10728e019c5ab816aa6d6ae8f247317624a545fe",
-   "date": "2026-12-29T13:49:01.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "Install the .NET 10 SDK in CI",
-   "repo": "SENESO/lsm-storage-engine",
-   "url": "https://github.com/SENESO/lsm-storage-engine/commit/d75f1f620a57357ed59acafdf0d693dd0bb103c7",
-   "date": "2026-12-29T13:48:11.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "Install the .NET 10 SDK in CI",
-   "repo": "SENESO/rate-limiter-csharp",
-   "url": "https://github.com/SENESO/rate-limiter-csharp/commit/e495dfe1a1538a9fe422a0962db68a903ecbaad6",
-   "date": "2026-12-29T13:48:03.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "Add a net10.0 target alongside net8.0",
-   "repo": "SENESO/lsm-storage-engine",
-   "url": "https://github.com/SENESO/lsm-storage-engine/commit/d0ed3829173683d50a805b147963bbff736ba37c",
-   "date": "2026-12-29T13:47:30.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "Add a net10.0 target alongside net8.0",
-   "repo": "SENESO/rate-limiter-csharp",
-   "url": "https://github.com/SENESO/rate-limiter-csharp/commit/b92157ca740670d475fa0e7310fd947fd8040b8a",
-   "date": "2026-12-29T13:47:23.000+02:00"
-  },
-  {
-   "type": "commit",
-   "title": "Add a net10.0 target alongside net8.0",
-   "repo": "SENESO/message-queue-csharp",
-   "url": "https://github.com/SENESO/message-queue-csharp/commit/828c75e12ff165bf58d6dc0e8f61227b3c6f466e",
-   "date": "2026-12-29T13:41:48.000+02:00"
   }
  ]
 }
