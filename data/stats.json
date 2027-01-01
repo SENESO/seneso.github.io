@@ -1,12 +1,12 @@
 {
- "generatedAt": "2027-01-01T06:56:36Z",
+ "generatedAt": "2027-01-01T19:55:21Z",
  "owner": "SENESO",
  "totals": {
-  "repositories": 88,
+  "repositories": 89,
   "public": 81,
-  "private": 7,
-  "codeLines": 1263319,
-  "commits": 3256,
+  "private": 8,
+  "codeLines": 1265300,
+  "commits": 3323,
   "languages": 19,
   "mergedPRs": 5
  },
@@ -14,7 +14,7 @@
   {
    "name": "C#",
    "lines": 759704,
-   "pct": 60.1
+   "pct": 60.0
   },
   {
    "name": "TypeScript",
@@ -24,7 +24,7 @@
   {
    "name": "C++",
    "lines": 111872,
-   "pct": 8.9
+   "pct": 8.8
   },
   {
    "name": "PHP",
@@ -34,12 +34,12 @@
   {
    "name": "C/C++ Header",
    "lines": 56251,
-   "pct": 4.5
+   "pct": 4.4
   },
   {
    "name": "Python",
-   "lines": 52020,
-   "pct": 4.1
+   "lines": 53307,
+   "pct": 4.2
   },
   {
    "name": "JavaScript",
@@ -48,7 +48,7 @@
   },
   {
    "name": "CSS",
-   "lines": 11140,
+   "lines": 11408,
    "pct": 0.9
   },
   {
@@ -63,8 +63,8 @@
   },
   {
    "name": "Kotlin",
-   "lines": 5645,
-   "pct": 0.4
+   "lines": 6071,
+   "pct": 0.5
   },
   {
    "name": "Shell",
@@ -147,7 +147,7 @@
    },
    {
     "month": "2027-01",
-    "commits": 13
+    "commits": 80
    }
   ],
   "dailyCommits": [
@@ -493,10 +493,10 @@
    },
    {
     "date": "2027-01-01",
-    "commits": 13
+    "commits": 80
    }
   ],
-  "totalCommits": 3256,
+  "totalCommits": 3323,
   "firstMonth": "2025-03",
   "lastMonth": "2027-01",
   "firstDay": "2025-03-17",
@@ -817,6 +817,30 @@
    "updatedAt": "2026-11-24T22:36:31Z",
    "group": "library",
    "fork": true
+  },
+  {
+   "name": "desfire-loyalty-reader",
+   "url": "https://github.com/SENESO/desfire-loyalty-reader",
+   "visibility": "Private",
+   "summary": "",
+   "primaryLanguage": "Kotlin",
+   "topLanguages": [
+    {
+     "name": "Kotlin",
+     "lines": 426
+    }
+   ],
+   "codeLines": 426,
+   "treeLines": 497,
+   "locSource": "github-clone",
+   "license": null,
+   "tests": null,
+   "stars": 0,
+   "forks": 0,
+   "createdAt": "2027-01-01T15:18:28Z",
+   "updatedAt": "2027-01-01T15:18:40Z",
+   "group": "private",
+   "fork": false
   },
   {
    "name": "developer-signal",
@@ -2468,7 +2492,7 @@
     }
    ],
    "codeLines": 2498,
-   "treeLines": 5763,
+   "treeLines": 5799,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
@@ -2836,26 +2860,30 @@
    "url": "https://github.com/SENESO/zient-os",
    "visibility": "Public",
    "summary": "Zient OS — Pop!_OS 24.04 based zero-terminal OS with Windows app/game bridge, COSMIC Store fork, and safe Dual Boot installer",
-   "primaryLanguage": "Python",
+   "primaryLanguage": "Shell",
    "topLanguages": [
     {
      "name": "Python",
-     "lines": 1243
+     "lines": 2530
+    },
+    {
+     "name": "CSS",
+     "lines": 268
     },
     {
      "name": "Shell",
      "lines": 64
     }
    ],
-   "codeLines": 1307,
-   "treeLines": 2954,
+   "codeLines": 2862,
+   "treeLines": 6465,
    "locSource": "github-clone",
    "license": null,
    "tests": null,
    "stars": 0,
    "forks": 0,
    "createdAt": "2027-01-01T04:36:46Z",
-   "updatedAt": "2027-01-01T04:36:57Z",
+   "updatedAt": "2027-01-01T13:10:50Z",
    "group": "library",
    "fork": false
   }
