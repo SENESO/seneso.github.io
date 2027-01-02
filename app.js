@@ -534,6 +534,17 @@
     document.documentElement.dataset.theme = next;
     try { localStorage.setItem('site-theme', next); } catch (e) {}
     syncThemeBtn();
+
+  /* sky scene: click cycles the drawing (stars/birds/clouds + wing pose)
+     and flips light/dark, so the moon below the eagle becomes the sun. */
+  var sky = document.getElementById('sky-scene');
+  if (sky) sky.addEventListener('click', function () {
+    sky.dataset.scene = String((parseInt(sky.dataset.scene || '0', 10) + 1) % 3);
+    var next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('site-theme', next); } catch (e) {}
+    syncThemeBtn();
+  });
     toast(next === 'dark' ? 'Dark theme — black & gold' : 'Light theme');
   });
   syncThemeBtn();

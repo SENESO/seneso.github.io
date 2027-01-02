@@ -162,7 +162,68 @@
 
   <!-- ============================ HERO ============================ -->
   <section class="hero">
-    <img class="hero__emblem" src="assets/logo.png" alt="" aria-hidden="true" width="512" height="512" fetchpriority="high" decoding="async">
+        <button class="sky-scene" id="sky-scene" type="button" data-scene="0"
+      aria-label="Golden eagle scene — click to change the drawing and switch between light and dark theme"
+      title="Click: new drawing, sun / moon">
+      <svg viewBox="0 0 480 370" role="img" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="sky-gold" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e8cf8f"/><stop offset="1" stop-color="#a97f2f"/>
+          </linearGradient>
+          <mask id="sky-crescent">
+            <rect width="480" height="370" fill="#fff"/>
+            <circle class="sky-bite" cx="262" cy="282" r="30" fill="#000"/>
+          </mask>
+        </defs>
+
+        <!-- scene 0: stars / scene 1: birds / scene 2: clouds -->
+        <g class="sky-layer sky-layer--stars" fill="currentColor">
+          <circle cx="52" cy="46" r="2.4"/><circle cx="112" cy="26" r="1.8"/>
+          <circle cx="392" cy="34" r="2.2"/><circle cx="438" cy="84" r="1.7"/>
+          <circle cx="70" cy="128" r="1.6"/><circle cx="420" cy="150" r="2"/>
+          <path d="M330 58l2.2 5.4 5.4 2.2-5.4 2.2L330 73l-2.2-5.2-5.4-2.2 5.4-2.2Z"/>
+          <path d="M150 84l1.8 4.4 4.4 1.8-4.4 1.8L150 96.4l-1.8-4.4-4.4-1.8 4.4-1.8Z"/>
+        </g>
+        <g class="sky-layer sky-layer--birds" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+          <path d="M58 74q10-9 20 0q10-9 20 0"/><path d="M368 52q9-8 18 0q9-8 18 0"/>
+          <path d="M96 130q8-7 16 0q8-7 16 0"/><path d="M352 122q8-7 16 0q8-7 16 0"/>
+        </g>
+        <g class="sky-layer sky-layer--clouds" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+          <path d="M40 96a20 20 0 0 1 38-8 16 16 0 0 1 30 8"/>
+          <path d="M356 78a18 18 0 0 1 34-7 15 15 0 0 1 28 7"/>
+          <path d="M64 168a15 15 0 0 1 28-6 12 12 0 0 1 22 6"/>
+        </g>
+
+        <!-- golden eagle, original line drawing -->
+        <g class="sky-eagle" fill="none" stroke="url(#sky-gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <g class="sky-wing sky-wing--l">
+            <path d="M230 158C184 108 118 82 40 84c38 16 68 36 92 62"/>
+            <path d="M226 182c-40-26-86-38-132-34 34 12 62 28 84 50" stroke-width="3.5"/>
+            <path d="M222 202c-30-14-62-20-94-16" stroke-width="3"/>
+          </g>
+          <g class="sky-wing sky-wing--r">
+            <path d="M250 158c46-50 112-76 190-74-38 16-68 36-92 62"/>
+            <path d="M254 182c40-26 86-38 132-34-34 12-62 28-84 50" stroke-width="3.5"/>
+            <path d="M258 202c30-14 62-20 94-16" stroke-width="3"/>
+          </g>
+          <path d="M240 132c-13 24-15 54-6 86l6 20 6-20c9-32 7-62-6-86Z"/>
+          <path d="M224 222l16 26 16-26" stroke-width="4"/>
+          <circle cx="240" cy="114" r="16"/>
+          <path d="M254 108l24 7-22 11M230 102c5-7 14-10 22-6" stroke-width="4"/>
+          <circle cx="246" cy="112" r="2.6" fill="url(#sky-gold)" stroke="none"/>
+        </g>
+
+        <!-- moon <-> sun, below the eagle -->
+        <g class="sky-body">
+          <g class="sky-rays" stroke="url(#sky-gold)" stroke-width="5" stroke-linecap="round">
+            <path d="M240 216v-16M240 348v16M174 282h-16M306 282h16M193 235l-12-12M287 329l12 12M287 235l12-12M193 329l-12 12"/>
+          </g>
+          <circle class="sky-disc" cx="240" cy="282" r="34" fill="url(#sky-gold)" mask="url(#sky-crescent)"/>
+        </g>
+        <path class="sky-horizon" d="M70 348h340" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 9"/>
+      </svg>
+      <span class="sky-scene__hint" aria-hidden="true">click the sky</span>
+    </button>
     <p class="status-pill"><span class="status-pill__dot" aria-hidden="true"></span>Open to backend roles · Cairo / remote</p>
     <p class="kicker"><span class="kicker__rule"></span>Cairo, Egypt · Backend Developer</p>
     <h1 class="hero__name">Eslam Ashraf<br><em>Antar</em></h1>
