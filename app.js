@@ -980,6 +980,7 @@
     day=!siteDark();
     btnNight.setAttribute('aria-pressed',day?'false':'true');
     btnDay.setAttribute('aria-pressed',day?'true':'false');
+    if(typeof label==='function')label();
   }
   function applyMode(wantDay){
     var dark=!wantDay;
