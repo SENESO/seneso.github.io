@@ -102,7 +102,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('site-theme');if(t)document.documentElement.dataset.theme=t;var qp=new URLSearchParams(location.search).get('theme');if(qp==='dark'||qp==='light')document.documentElement.dataset.theme=qp;}catch(e){}</script>
 <link rel="stylesheet" href="styles.css">
 <style>.skip-link{position:absolute;left:-9999px;top:0;background:#111;color:#f5c542;padding:.6rem 1rem;z-index:99}.skip-link:focus{left:0}</style>
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
@@ -162,7 +162,187 @@
 
   <!-- ============================ HERO ============================ -->
   <section class="hero">
-    <img class="hero__emblem" src="assets/logo.png" alt="" aria-hidden="true" width="512" height="512" fetchpriority="high" decoding="async">
+<figure class="hero__plate" data-plate>
+      <button class="pl__btn" id="pl-toggle" type="button" aria-label="Turn the plate">
+        <svg class="pl__svg" id="pl-plate" viewBox="0 0 420 420" role="img" aria-hidden="true">
+          <defs>
+            <clipPath id="pl-discClip"><circle id="pl-discClipCircle" cx="210" cy="252" r="56"/></clipPath>
+            <pattern id="pl-hatch" width="5" height="5" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+              <line class="hatchline" x1="0" y1="0" x2="0" y2="5" stroke-width="1.2" opacity=".6"/>
+            </pattern>
+            <pattern id="pl-sunHatch" width="4" height="4" patternTransform="rotate(38)" patternUnits="userSpaceOnUse">
+              <line class="sunline" x1="0" y1="0" x2="0" y2="4" stroke-width=".8" opacity=".45"/>
+            </pattern>
+            <linearGradient id="pl-beamFade" gradientUnits="userSpaceOnUse" x1="322" y1="0" x2="416" y2="0">
+              <stop offset="0" stop-color="#D9B96E" stop-opacity=".42"/>
+              <stop offset=".6" stop-color="#D9B96E" stop-opacity=".16"/>
+              <stop offset="1" stop-color="#D9B96E" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="pl-horizon" gradientUnits="userSpaceOnUse" x1="0" y1="286" x2="0" y2="320"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="pl-below"><rect x="0" y="0" width="420" height="420" fill="url(#pl-horizon)"/></mask>
+            <radialGradient id="pl-glow"><stop offset="0" stop-color="#E0A24A" stop-opacity=".26"/><stop offset="1" stop-color="#E0A24A" stop-opacity="0"/></radialGradient>
+            <radialGradient id="pl-glowN"><stop offset="0" stop-color="#8FA2B8" stop-opacity=".22"/><stop offset="1" stop-color="#8FA2B8" stop-opacity="0"/></radialGradient>
+          </defs>
+
+          <g id="pl-stars"></g>
+
+          <g id="pl-back">
+        <g class="pl-scene" data-i="0" data-side="back">
+          <path class="ln2" d="M26 302H394" stroke-width="1.1" opacity=".5"/>
+          <circle cx="210" cy="252" r="104" fill="none" class="ln2" stroke-width="1" stroke-dasharray="1 7" opacity=".5"/>
+          <path class="gold" d="M112 214A104 104 0 0 1 160 160" stroke-width="1.2" opacity=".55" stroke-linecap="round"/>
+</g>
+        <g class="pl-scene" data-i="1" data-side="back">
+          <defs>
+            <clipPath id="pl-hillClip"><path d="M244 302L250 240L260 204L280 190L304 186L328 192L350 204L366 226L380 250L420 266L420 302Z"/></clipPath>
+          </defs>
+          <path class="ln2" d="M26 302H244" stroke-width="1.1" opacity=".45"/>
+          <path class="ln2" d="M26 292q54-10 96-2t68-6" stroke-width="1" opacity=".28"/>
+          <path class="ln" d="M244 302L250 240L260 204L280 190L304 186L328 192L350 204L366 226L380 250L420 266L420 302Z" stroke-width="1.3"/>
+          <g clip-path="url(#pl-hillClip)">
+            <g class="ln2" stroke-width="1" opacity=".4">
+              <path d="M240 288H424"/><path d="M240 272H424"/><path d="M240 256H424"/>
+              <path d="M240 240H424"/><path d="M240 224H424"/><path d="M240 208H424"/>
+            </g>
+            <path fill="url(#pl-hatch)" opacity=".2" d="M240 256H424V272H240Z"/>
+            <path class="gold" d="M240 240H424" stroke-width="1.3" opacity=".55"/>
+            <path class="gold" d="M240 243H424" stroke-width=".7" opacity=".28"/>
+          </g>
+          <g class="ln2" stroke-width="1" opacity=".4">
+            <path d="M238 296h9"/><path d="M230 288h8"/>
+          </g>
+</g>
+        <g class="pl-scene" data-i="2" data-side="back">
+          <path class="ln2" d="M26 302H394" stroke-width="1.1" opacity=".45"/>
+</g>
+        <g class="pl-scene" data-i="3" data-side="back">
+          <path class="ln2" d="M26 302H394" stroke-width="1.1" opacity=".4"/>
+</g>
+        <g class="pl-scene" data-i="4" data-side="back">
+          <path class="ln2" d="M26 262q64-24 124-4t120-8 60 12 44 8" stroke-width="1" opacity=".45"/>
+</g>
+          </g>
+
+          <circle id="pl-glowDayC" cx="210" cy="252" r="130" fill="url(#pl-glow)" opacity="0"/>
+          <circle id="pl-glowNightC" cx="210" cy="252" r="130" fill="url(#pl-glowN)" opacity="1"/>
+
+          <g id="pl-rays" opacity="0"></g>
+
+          <g mask="url(#pl-below)"><g id="pl-disc">
+            <circle cx="210" cy="252" r="56" fill="url(#pl-hatch)" id="pl-discHatch" opacity="1"/>
+            <circle cx="210" cy="252" r="56" class="sunfill" id="pl-discWarm" opacity="0"/>
+            <circle cx="210" cy="252" r="56" fill="url(#pl-sunHatch)" id="pl-discSunHatch" opacity="0"/>
+            <circle cx="210" cy="252" r="44" fill="none" class="gold" stroke-width=".9" opacity="0" id="pl-innerRing"/>
+            <circle id="pl-discOutline" cx="210" cy="252" r="56" fill="none" class="ln" stroke-width="1.25" opacity=".9"/>
+            <circle id="pl-discEdgeGold" cx="210" cy="252" r="56" fill="none" class="gold" stroke-width="1.1" opacity="0"/>
+            <g clip-path="url(#pl-discClip)">
+              <circle id="pl-shadow" cx="228" cy="238" r="56" fill="var(--moon-shadow)" opacity="1"/>
+            </g>
+          </g></g>
+
+          <g id="pl-front">
+        <g class="pl-scene" data-i="0" data-side="front">
+          <g class="wat" stroke-width="1.3" opacity=".5">
+            <path d="M150 320h26"/><path d="M188 330h44"/><path d="M142 340h28"/>
+            <path d="M196 350h48"/><path d="M154 360h26"/><path d="M204 370h24"/>
+          </g>
+          <g class="wat" stroke-width="1.4" opacity=".8">
+            <path d="M190 318h40"/><path d="M182 330h22"/><path d="M212 330h18"/><path d="M196 342h28"/>
+          </g>
+</g>
+        <g class="pl-scene" data-i="1" data-side="front">
+          <g class="ln" stroke-width="1.1" opacity=".75">
+            <path d="M40 320h26l8 9H34z"/>
+            <path d="M92 326h18l6 7H86z"/>
+            <path d="M150 322h10l5 6h-15z"/>
+          </g>
+          <g class="ln2" stroke-width="1" opacity=".35">
+            <path d="M34 331h40"/><path d="M86 335h30"/><path d="M150 330h15"/>
+            <path d="M196 328h6"/><path d="M214 338h4"/>
+          </g>
+</g>
+        <g class="pl-scene" data-i="2" data-side="front">
+          <path class="ln" d="M282 302c6-15 21-21 36-17l14 7 11 10" stroke-width="1.2"/>
+          <path class="ln" d="M296 302l7-104h22l7 104" stroke-width="1.2"/>
+          <path class="ln2" d="M300 200h28" stroke-width="1.1" opacity=".8"/>
+          <g class="ln2" stroke-width="1" opacity=".5"><path d="M301 242h26"/><path d="M303 266h22"/><path d="M305 288h18"/></g>
+          <path class="ln" d="M305 182h16v18h-16z" stroke-width="1.2"/>
+          <path class="ln" d="M303 182l10-13 10 13" stroke-width="1.2"/>
+          <path class="ln2" d="M313 169v-9" stroke-width="1"/>
+          <path id="pl-beam" d="M322 185L416 147L416 235L322 197Z" fill="url(#pl-beamFade)"/>
+          <circle id="pl-lamp" class="lit" cx="313" cy="191" r="2.6"/>
+          <g class="wat" stroke-width="1.2" opacity=".45"><path d="M286 314h22"/><path d="M312 322h30"/><path d="M276 332h18"/></g>
+</g>
+        <g class="pl-scene" data-i="3" data-side="front">
+          <g class="ln" stroke-width="1.1">
+            <rect x="38" y="286" width="30" height="16"/>
+            <rect x="72" y="276" width="24" height="26"/>
+            <rect x="178" y="290" width="26" height="12"/>
+            <rect x="208" y="282" width="30" height="20"/>
+            <rect x="262" y="288" width="34" height="14"/>
+            <rect x="300" y="278" width="26" height="24"/>
+            <rect x="330" y="290" width="30" height="12"/>
+            <rect x="364" y="284" width="22" height="18"/>
+          </g>
+          <path class="ln" d="M100 302v-14h58v14" stroke-width="1.2"/>
+          <path class="ln" d="M102 288a27 20 0 0 1 54 0" stroke-width="1.2"/>
+          <path class="ln2" d="M129 268v-8" stroke-width="1"/>
+          <circle class="ln2" cx="129" cy="258" r="1.8" stroke-width="1" fill="none"/>
+          <g class="ln" stroke-width="1.2">
+            <path d="M162 302V242h12v60"/>
+            <path d="M158 242h20"/>
+            <path d="M164 242V224h8v18"/>
+            <path d="M162 224a6 6 0 0 1 12 0"/>
+          </g>
+          <path class="ln2" d="M168 218v-8" stroke-width="1"/>
+          <circle class="ln2" cx="168" cy="208" r="1.6" stroke-width="1" fill="none"/>
+          <g class="ln" stroke-width="1.2">
+            <path d="M246 302V228h12v74"/>
+            <path d="M242 228h20"/>
+            <path d="M248 228V208h8v20"/>
+            <path d="M246 208a6 6 0 0 1 12 0"/>
+          </g>
+          <path class="ln2" d="M252 202v-8" stroke-width="1"/>
+          <circle class="ln2" cx="252" cy="192" r="1.6" stroke-width="1" fill="none"/>
+          <g class="ln2" stroke-width="1" opacity=".6">
+            <path d="M304 284h18M304 292h18M304 298h18"/>
+            <path d="M310 278v24M318 278v24"/>
+          </g>
+          <g class="lit">
+            <rect x="44" y="290" width="3" height="3"/><rect x="56" y="290" width="3" height="3"/>
+            <rect x="78" y="282" width="3" height="3"/><rect x="88" y="290" width="3" height="3"/>
+            <rect x="214" y="288" width="3" height="3"/><rect x="228" y="288" width="3" height="3"/>
+            <rect x="268" y="292" width="3" height="3"/><rect x="280" y="292" width="3" height="3"/>
+            <rect x="336" y="294" width="3" height="3"/><rect x="370" y="288" width="3" height="3"/>
+            <rect x="184" y="294" width="3" height="3"/>
+          </g>
+          <g class="wat" stroke-width="1.2" opacity=".45">
+            <path d="M36 320h96"/><path d="M160 320h84"/><path d="M268 320h96"/>
+            <path d="M64 330h64"/><path d="M188 330h52"/><path d="M286 330h68"/>
+            <path d="M40 342h80"/><path d="M196 342h58"/><path d="M300 342h60"/>
+          </g>
+          <g class="wat" stroke-width="1.2" opacity=".3">
+            <path d="M126 352h20"/><path d="M170 352h8"/><path d="M250 352h16"/>
+          </g>
+</g>
+        <g class="pl-scene" data-i="4" data-side="front">
+          <path class="ln" d="M26 284q70-26 140-4t110-6 58 14 44 6" stroke-width="1.1" opacity=".85"/>
+          <path class="ln" d="M26 300q86-34 160-8t130 2 78 14" stroke-width="1.3"/>
+</g>
+          </g>
+        </svg>
+      </button>
+      <figcaption class="pl__cap">
+        <div class="pl__cap__row">
+          <span class="pl__cap__now"><b id="pl-sceneName">Tide</b><i id="pl-sceneIdx">1 / 5</i></span>
+          <span class="pl__cap__modes">
+            <button class="pl__mode" id="pl-btnNight" type="button" aria-pressed="true" aria-label="Night: dark mode">Night</button>
+            <button class="pl__mode" id="pl-btnDay" type="button" aria-pressed="false" aria-label="Day: light mode">Day</button>
+          </span>
+        </div>
+        <div class="pl__cap__hint"><b>Click the plate</b> for the next scene</div>
+      </figcaption>
+    </figure>
     <p class="status-pill"><span class="status-pill__dot" aria-hidden="true"></span>Open to backend roles · Cairo / remote</p>
     <p class="kicker"><span class="kicker__rule"></span>Cairo, Egypt · Backend Developer</p>
     <h1 class="hero__name">Eslam Ashraf<br><em>Antar</em></h1>
@@ -488,3 +668,4 @@
 <script src="app.js" defer></script>
 </body>
 </html>
+
